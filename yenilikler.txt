@@ -1,0 +1,6 @@
+# 0.5.1
+Dört karakter: Çavuş, Sağlıkçı, İtfaiyeci, Bordo Bereli.
+Üç yeni silah: hafif makineli, nişancı tüfeği, balta.
+Yeni harita: Liman. Kar, konteynerler, gözcü ışığı.
+Yeni mod: Sonsuz. Her gece başka bir bela.
+Oyun artık buradan kurulur, buradan güncellenir.

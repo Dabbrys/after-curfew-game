@@ -1,0 +1,73 @@
+# Krediler
+
+| Ne | Kaynak | Yazar | Lisans |
+|---|---|---|---|
+| Asker ve zombi modelleri | [Microsoft Rocketbox](https://github.com/microsoft/Microsoft-Rocketbox), GLB hali [mini-cry](https://github.com/vvanghelue/mini-cry) deposundan. Zombi derisi, kir ve kan bizim. | Microsoft | MIT |
+| Model dönüşümü | mini-cry | vvanghelue | ISC (package.json) |
+| Hareketler | [Mesh2Motion](https://github.com/Mesh2Motion/mesh2motion-app) | Mesh2Motion, Quaternius | CC0 |
+| Tabanca (Service Pistol) | [Poly Haven](https://polyhaven.com/a/service_pistol) | Mateusz Sadek | CC0 |
+| Tüfek (AKM) | [OpenGameArt](https://opengameart.org/content/akm) | LonesomeDucky | CC0 |
+| Pompalı (Mossberg 500) | [3D Model Haven](https://archive.org/details/gun_models.7z) | Rajil Jose Macatangay | CC0 |
+| Hafif makineli (Kriss Vector) | [3D Model Haven](https://archive.org/details/gun_models.7z) | Rajil Jose Macatangay | CC0 |
+| Nişancı tüfeği (Bolt Action Rifle 7.62) | [Poly Haven](https://polyhaven.com/a/bolt_action_rifle_7_62) | Mateusz Sadek | CC0 |
+| Balta (Wooden Axe 02) | [Poly Haven](https://polyhaven.com/a/wooden_axe_02) | Poly Haven | CC0 |
+| Sokak ve liman eşyası, dokular | [Poly Haven](https://polyhaven.com), [ayna](https://github.com/zuujis-cc0) | Poly Haven | CC0 |
+| Tabela yazı tipleri (Oswald, Permanent Marker) | [Fontsource](https://fontsource.org) | Vernon Adams ve katkıcılar; Font Diner | OFL 1.1; Apache 2.0 |
+| Silah sesleri | [Freesound](https://freesound.org), mini-cry deposundan | ninebilly, michorvath, lensflare8642, hyperix6, SuperPhat, jackthemurray | CC0 |
+| Zombi ve insan sesleri | [OpenGameArt](https://opengameart.org) | Darsycho, Vinrax, thebardofblasphemy | CC0 |
+| Yağmur, gök gürültüsü | OpenGameArt | Kresiek The Furry, WuxiaScrub | CC0 |
+| Müzik: Post Apocalyptic Wastelands | OpenGameArt | Juhani Junkala (SubspaceAudio) | CC0 |
+| Arayüz sesleri | OpenGameArt | Kenney | CC0 |
+| Motor | [Godot 4.7.2](https://godotengine.org/license) | Godot katkıcıları | MIT |
+
+## Microsoft Rocketbox: MIT License
+
+Copyright (c) 2020 Microsoft
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+## Eklenti
+
+- Latency & Upscaling 1.0.0, https://github.com/M-Rocchinotti/godot-latency-upscaling, MIT. Copyright (c) 2026 M-Rocchinotti and contributors. Tam metin:
+
+```
+MIT License
+
+Copyright (c) 2026 M-Rocchinotti and contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
+
+NVIDIA, DLSS, Reflex ve RTX, NVIDIA Corporation'ın; AMD ve FSR, Advanced Micro Devices'ın markalarıdır. Oyun bu firmalarla bağlantılı değildir.
