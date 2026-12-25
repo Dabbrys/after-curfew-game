@@ -1,5 +1,6 @@
-# 1.0.1
-Modem kapıyı açmasa da çoğu evde arkadaşınla oynarsın, ayar gerekmez.
-Oda kur, kodu gönder; onun ekranında çıkan kodu da sen yapıştır.
-Modem izin veriyorsa tek kod yine yeter.
-İkiniz de 1.0.1 olmalısınız.
+# 1.1.0
+Normal artık zor: zombiler yolunu keser, yandan dolanır, yürürken de vurur.
+21 yeni karaborsa eşyası, 14 yeni yetenek, 2 lanetli eşya, lazer.
+Işık bombası, soğuk tüp ve ilk yardım kutusu.
+Her şey elindeki silaha uyar: baltaya susturucu takılmaz.
+Yanma ve kanama artık patronun zırhını atlamaz.
