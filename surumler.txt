@@ -1,3 +1,10 @@
+# 1.2.2
+İki kişide arkadaşın hurda ve deneyim alamıyordu, düzeldi. Hareketler daha akıcı.
+Denge: hurda artık taşmaz, oyun ilerledikçe kolaylaşmaz. Tren hep acıtır.
+Karaborsada silah değiştirmeden önce neyi kaybedeceğin sorulur.
+Mühendis ve alev makinesi güçlendi. Mühendis'in yürüyüşü ve silah tutuşu düzeldi.
+Sis, dondurma efekti, yetenek kartları ve Kasap'ın savuruşu yenilendi.
+
 # 1.2.1
 Arkadaşınla oynarken aranızdaki gecikme ms olarak görünür.
 Oyun online: arkadaşınla iki kişi oynayabilirsin.
