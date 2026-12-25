@@ -1,6 +1,6 @@
-# 0.5.1
-Dört karakter: Çavuş, Sağlıkçı, İtfaiyeci, Bordo Bereli.
-Üç yeni silah: hafif makineli, nişancı tüfeği, balta.
-Yeni harita: Liman. Kar, konteynerler, gözcü ışığı.
-Yeni mod: Sonsuz. Her gece başka bir bela.
-Oyun artık buradan kurulur, buradan güncellenir.
+# 0.6.0
+Üç patron: Albay, Kasap ve Zokacı. Artık konuşuyorlar.
+Üç yeni zombi: Kusan, Kalkanlı, Çığırtkan.
+35 yetenek, dört nadirlik. Harita dalgalar arasında değişiyor.
+Gamepad desteği, yeni açılış, yükleme ve seçim ekranları.
+Patron vurunca yere serilirsin. Oyun daha hafif, gölgeler daha iyi.

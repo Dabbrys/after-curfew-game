@@ -16,6 +16,8 @@
 | Silah sesleri | [Freesound](https://freesound.org), mini-cry deposundan | ninebilly, michorvath, lensflare8642, hyperix6, SuperPhat, jackthemurray | CC0 |
 | Zombi ve insan sesleri | [OpenGameArt](https://opengameart.org) | Darsycho, Vinrax, thebardofblasphemy | CC0 |
 | Yağmur, gök gürültüsü | OpenGameArt | Kresiek The Furry, WuxiaScrub | CC0 |
+| Darbe, kemik, balçık, çığlık, metal sesleri | OpenGameArt ([Fleshy Bone Break](https://opengameart.org/content/fleshy-bone-breaksnap-sfx), [Evil Screech](https://opengameart.org/content/evil-screech-1), [Female Scream](https://opengameart.org/content/female-scream-1), [Impact](https://opengameart.org/content/10-impactshield-blocks), [Slime](https://opengameart.org/content/10-slimewater-monsterwater), [Metal and Wood](https://opengameart.org/content/100-cc0-metal-and-wood-sfx)); karışımlar bizim | Zane Little Music, Nocturnal_Vanguard, StarNinjas, rubberduck | CC0 |
+| Patron sesleri | [Piper](https://github.com/rhasspy/piper) Türkçe sesleri Fahrettin ve Fettah ile üretildi, işleme bizim. Ses kayıtları: [NabuCasa voice-datasets](https://github.com/NabuCasa/voice-datasets) | Fahrettin, Fettah | CC0 kayıtlar |
 | Müzik: Post Apocalyptic Wastelands | OpenGameArt | Juhani Junkala (SubspaceAudio) | CC0 |
 | Arayüz sesleri | OpenGameArt | Kenney | CC0 |
 | Motor | [Godot 4.7.2](https://godotengine.org/license) | Godot katkıcıları | MIT |
