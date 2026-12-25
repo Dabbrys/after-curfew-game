@@ -1,0 +1,47 @@
+# 1.2.0
+Gecenin Emri: her gün herkese aynı görev, iki zor kural, kendi rekoru.
+Koşu bitince seni kimin yaraladığını, neyle vurduğunu görürsün.
+Sicil: bütün koşuların toplamı. Nişangâh ve gösterge senin istediğin gibi.
+Launcher bozuk dosyayı onarır, oyunu taşır, eski notları gösterir.
+İtfaiyeci patlama ve asitten %40 az yara alır. Boş açılan launcher düzeldi.
+
+# 1.1.0
+Normal artık zor: zombiler yolunu keser, yandan dolanır, yürürken de vurur.
+21 yeni karaborsa eşyası, 14 yeni yetenek, 2 lanetli eşya, lazer.
+Işık bombası, soğuk tüp ve ilk yardım kutusu.
+Her şey elindeki silaha uyar: baltaya susturucu takılmaz.
+Yanma ve kanama artık patronun zırhını atlamaz.
+
+# 1.0.1
+Modem kapıyı açmasa da çoğu evde arkadaşınla oynarsın, ayar gerekmez.
+Oda kur, kodu gönder; onun ekranında çıkan kodu da sen yapıştır.
+Modem izin veriyorsa tek kod yine yeter.
+İkiniz de 1.0.1 olmalısınız.
+
+# 1.0.0
+Arkadaşınla oyna: iki kişi, kodla, doğrudan bağlantı.
+İki yeni harita (Metro, Benzinlik) ve dördüncü patron: Makinist.
+Cepler: bomba, molotof, taret, barikat, mayın. Her askere özel yetenek.
+Mühendis, Alev Makinesi, Pala; üç zorluk, 18 başarım, kıyafetler.
+Köpekler, sürünenler, Yıkıcı ve seçkinler. Artık kimse ölümsüz değil.
+
+# 0.6.1
+Launcher artık kendini de yeniler ve hemen yeni haliyle açılır.
+Kusmuğun etrafındaki yeşil kare gitti, asit artık gerçek gibi.
+Üç patron konuşuyor: Albay, Kasap ve Zokacı. Üç yeni zombi.
+35 yetenek, dört nadirlik. Harita dalgalar arasında değişiyor.
+Gamepad desteği, yeni açılış, yükleme ve seçim ekranları.
+
+# 0.6.0
+Üç patron: Albay, Kasap ve Zokacı. Artık konuşuyorlar.
+Üç yeni zombi: Kusan, Kalkanlı, Çığırtkan.
+35 yetenek, dört nadirlik. Harita dalgalar arasında değişiyor.
+Gamepad desteği, yeni açılış, yükleme ve seçim ekranları.
+Patron vurunca yere serilirsin. Oyun daha hafif, gölgeler daha iyi.
+
+# 0.5.1
+Dört karakter: Çavuş, Sağlıkçı, İtfaiyeci, Bordo Bereli.
+Üç yeni silah: hafif makineli, nişancı tüfeği, balta.
+Yeni harita: Liman. Kar, konteynerler, gözcü ışığı.
+Yeni mod: Sonsuz. Her gece başka bir bela.
+Oyun artık buradan kurulur, buradan güncellenir.
