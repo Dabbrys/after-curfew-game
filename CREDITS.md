@@ -2,7 +2,7 @@
 
 | Ne | Kaynak | Yazar | Lisans |
 |---|---|---|---|
-| Asker ve zombi modelleri | [Microsoft Rocketbox](https://github.com/microsoft/Microsoft-Rocketbox), GLB hali [mini-cry](https://github.com/vvanghelue/mini-cry) deposundan. Zombi derisi, kir ve kan bizim. | Microsoft | MIT |
+| Asker, zombi ve köpek modelleri | [Microsoft Rocketbox](https://github.com/microsoft/Microsoft-Rocketbox), GLB hali [mini-cry](https://github.com/vvanghelue/mini-cry) deposundan. Zombi derisi, kir, kan ve kıyafet renkleri bizim. | Microsoft | MIT |
 | Model dönüşümü | mini-cry | vvanghelue | ISC (package.json) |
 | Hareketler | [Mesh2Motion](https://github.com/Mesh2Motion/mesh2motion-app) | Mesh2Motion, Quaternius | CC0 |
 | Tabanca (Service Pistol) | [Poly Haven](https://polyhaven.com/a/service_pistol) | Mateusz Sadek | CC0 |
@@ -11,13 +11,15 @@
 | Hafif makineli (Kriss Vector) | [3D Model Haven](https://archive.org/details/gun_models.7z) | Rajil Jose Macatangay | CC0 |
 | Nişancı tüfeği (Bolt Action Rifle 7.62) | [Poly Haven](https://polyhaven.com/a/bolt_action_rifle_7_62) | Mateusz Sadek | CC0 |
 | Balta (Wooden Axe 02) | [Poly Haven](https://polyhaven.com/a/wooden_axe_02) | Poly Haven | CC0 |
-| Sokak ve liman eşyası, dokular | [Poly Haven](https://polyhaven.com), [ayna](https://github.com/zuujis-cc0) | Poly Haven | CC0 |
+| El bombası, pala, balyoz, çalar saat, fener, cephane kutusu, bahçe cücesi ve öteki eşya | [Poly Haven](https://polyhaven.com) | Poly Haven | CC0 |
+| Harita eşyası, dokular | [Poly Haven](https://polyhaven.com), [ayna](https://github.com/zuujis-cc0) | Poly Haven | CC0 |
 | Tabela yazı tipleri (Oswald, Permanent Marker) | [Fontsource](https://fontsource.org) | Vernon Adams ve katkıcılar; Font Diner | OFL 1.1; Apache 2.0 |
 | Silah sesleri | [Freesound](https://freesound.org), mini-cry deposundan | ninebilly, michorvath, lensflare8642, hyperix6, SuperPhat, jackthemurray | CC0 |
 | Zombi ve insan sesleri | [OpenGameArt](https://opengameart.org) | Darsycho, Vinrax, thebardofblasphemy | CC0 |
 | Yağmur, gök gürültüsü | OpenGameArt | Kresiek The Furry, WuxiaScrub | CC0 |
 | Darbe, kemik, balçık, çığlık, metal sesleri | OpenGameArt ([Fleshy Bone Break](https://opengameart.org/content/fleshy-bone-breaksnap-sfx), [Evil Screech](https://opengameart.org/content/evil-screech-1), [Female Scream](https://opengameart.org/content/female-scream-1), [Impact](https://opengameart.org/content/10-impactshield-blocks), [Slime](https://opengameart.org/content/10-slimewater-monsterwater), [Metal and Wood](https://opengameart.org/content/100-cc0-metal-and-wood-sfx)); karışımlar bizim | Zane Little Music, Nocturnal_Vanguard, StarNinjas, rubberduck | CC0 |
 | Patron sesleri | [Piper](https://github.com/rhasspy/piper) Türkçe sesleri Fahrettin ve Fettah ile üretildi, işleme bizim. Ses kayıtları: [NabuCasa voice-datasets](https://github.com/NabuCasa/voice-datasets) | Fahrettin, Fettah | CC0 kayıtlar |
+| Patlama, alev, köpek, kırılma, atölye sesleri | OpenGameArt: Sci-Fi Sounds ([Kenney](https://kenney.nl)), 75 CC0 breaking / falling / hit sfx, 68 Workshop Sounds, köpek sesleri; karışımlar ve tren, korna, kalp atışı bizim | Kenney, rubberduck, OpenGameArt katkıcıları | CC0 |
 | Müzik: Post Apocalyptic Wastelands | OpenGameArt | Juhani Junkala (SubspaceAudio) | CC0 |
 | Arayüz sesleri | OpenGameArt | Kenney | CC0 |
 | Motor | [Godot 4.7.2](https://godotengine.org/license) | Godot katkıcıları | MIT |
