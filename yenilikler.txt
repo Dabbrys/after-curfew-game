@@ -1,6 +1,6 @@
-# 0.6.0
-Üç patron: Albay, Kasap ve Zokacı. Artık konuşuyorlar.
-Üç yeni zombi: Kusan, Kalkanlı, Çığırtkan.
+# 0.6.1
+Launcher artık kendini de yeniler ve hemen yeni haliyle açılır.
+Kusmuğun etrafındaki yeşil kare gitti, asit artık gerçek gibi.
+Üç patron konuşuyor: Albay, Kasap ve Zokacı. Üç yeni zombi.
 35 yetenek, dört nadirlik. Harita dalgalar arasında değişiyor.
 Gamepad desteği, yeni açılış, yükleme ve seçim ekranları.
-Patron vurunca yere serilirsin. Oyun daha hafif, gölgeler daha iyi.
