@@ -1,16 +1,94 @@
 # After Curfew
 
-**Oynamak için: [AfterCurfew-Launcher.zip](https://github.com/Dabbrys/after-curfew-game/raw/main/AfterCurfew-Launcher.zip) dosyasını indir, içindekini çıkar, aç, yer seç, Kur'a bas.** Oyunu ve sonraki güncellemeleri o indirir.
+Sokağa çıkma yasağı başladı. Dışarıda kalan sensin.
 
-Zombi dalgalarına karşı tek başına ya da **online**, arkadaşınla iki kişi oynanır.
+Yukarıdan bakılan 3D zombi oyunu. Kısa dalgalar, arada karaborsa. Tek başına ya da **online**, arkadaşınla iki kişi oynanır.
+
+## İndir
+
+**[AfterCurfew-Launcher.zip](https://github.com/Dabbrys/after-curfew-game/raw/main/AfterCurfew-Launcher.zip)** dosyasını indir, içindekini çıkar, aç, yer seç, **Kur**'a bas. Oyunu ve sonraki güncellemeleri launcher indirir.
+
+| | |
+|---|---|
+| Sistem | Windows 10 / 11, 64 bit |
+| Ekran kartı | Vulkan destekli |
+| Dil | Türkçe |
+| Ücret | Ücretsiz |
+
+Program imzalı değil. Windows uyarırsa: **Ek bilgi**, sonra **Yine de çalıştır**.
+
+## Oyun
+
+- **Hayatta kal.** Her dalga en çok bir dakika. Silahın en yakındakine kendi ateş eder; istersen nişanı sen alırsın.
+- **Güçlen.** Zombilerden düşen kan örnekleri deneyim verir. Seviye atlayınca üç yetenekten birini seçersin.
+- **Karaborsaya uğra.** Dalga bitince topladığın hurdayla silah, teçhizat, cephane alırsın. Lanetli mallar da var: çok verir, bedeli hurdayla ödenmez.
+- **Sabaha çık.** Onuncu dalgada bölgenin patronu gelir.
+
+### Askerler
+
+| Asker | Başladığı silah | Özel yeteneği |
+|---|---|---|
+| Çavuş | Tabanca | **Baskı Ateşi:** 4 saniye iki kat hızlı ateş |
+| Sağlıkçı | Hafif Makineli | **Sargı:** 2 saniye dur, canının üçte biri gelsin |
+| İtfaiyeci | Balta | **Kapı Kıran:** öne atılır, savurur |
+| Bordo Bereli | Nişancı Tüfeği | **Tek Nefes:** sonraki 3 vuruş kesin kritik |
+| Mühendis | Pompalı | **Seyyar Taret:** önüne 50 mermilik taret kurar |
+
+Her askerin üç kıyafeti var; ikisi oynadıkça açılır.
+
+### Bölgeler ve patronlar
+
+| Bölge | | Patronu |
+|---|---|---|
+| Sokak | Yağmur, dar kaldırım, park etmiş arabalar | Albay ya da Kasap |
+| Liman | Kar, konteyner koridorları, gözcü ışığı | Zokacı ya da Kasap |
+| Metro | Dar peron. Tren hâlâ çalışıyor | Makinist |
+| Benzinlik | Açık alan, altı pompa, bir kıvılcım | Albay ya da Kasap |
+
+Patronlar Türkçe konuşur.
+
+### Rakamlarla
+
+- 5 asker, 8 silah, 4 bölge, 4 patron
+- 54 yetenek, dört nadirlik: Sıradan, Nadir, Epik, Efsane
+- 37 teçhizat, 4 silah parçası, 6 lanetli mal, 10 cephane ve kurulan eşya
+- 10 çeşit zombi, 18 başarım
+
+### Modlar
+
+- **On Dalga:** sonunda patron var.
+- **Sonsuz:** sabah yok. Her gece başka bir bela: koşu gecesi, kuşatma, asit gecesi, elektrik kesintisi ve dördü daha.
+- **Gecenin Emri:** her gün herkese aynı, değişen kurallar.
+- **Online iki kişi:** biri oda kurar, altı harfli kodu arkadaşına verir. Düşeni arkadaşı kaldırır. İkinizin de sürümü aynı olmalı.
+- Üç zorluk: Kolay, Normal, Kâbus.
+
+## Kontroller
+
+| | Klavye ve fare | Oyun kolu |
+|---|---|---|
+| Yürü | W A S D ya da oklar | Sol çubuk |
+| Koş | Shift | RT, RB ya da sol çubuğa bas |
+| Nişanı kendin al | Fare sol tuşu basılı | Sağ çubuk |
+| Özel yetenek | F ya da Boşluk | Y ya da LT |
+| Cepteki eşya | Q ve E | LB ve X |
+| Durdur | Esc ya da P | Start |
+| FPS göster / tam ekran | F3 / F11 | |
+
+## Görüntü
+
+NVIDIA DLSS ve AMD FSR desteği, ayarlanabilir kalite, nişangâh, arayüz boyu ve kolay seçilen uyarı renkleri.
+
+## Sık sorulan
 
 **1.1.0'dan sonra launcher boş mu açılıyor?** O sürümün launcher'ı bozuktu ve kendini yenileyemez. Yukarıdaki zip'i bir kez yeniden indir ve aç; oyun ve kayıtların durur.
 
-Windows 10/11 64 bit ve Vulkan destekli ekran kartı ister. Program imzalı değil; Windows uyarırsa: Ek bilgi, Yine de çalıştır.
+**Dosyalar bozulursa?** Launcher'daki **Onar** düğmesi eksik ya da bozuk dosyaları yeniler.
 
-Buradaki öteki dosyalar launcher'ın indirdiği paketler. Onları elle indirme; kaynak kod burada değil.
+## Bu depo hakkında
 
-- `yenilikler.txt`: launcher'daki notlar. İlk satır başlık (`# ` ile), altında en çok beş satır. Değiştirince birkaç dakika içinde herkeste görünür.
-- `surumler.txt`: bütün sürümlerin notları.
-- `guncelleme.json`: güncel sürüm ve ona giden dosyalar. Elle değiştirme.
-- `CREDITS.md`: kullanılan eserler ve lisansları.
+Kaynak kod burada değil. Buradaki öteki dosyalar launcher'ın indirdiği paketler; onları elle indirme.
+
+- `yenilikler.txt`: güncel sürümün notları (launcher da bunu gösterir)
+- `surumler.txt`: bütün sürümlerin notları
+- `guncelleme.json`: güncel sürüm numarası ve dosyaları
+- `CREDITS.md`: kullanılan eserler ve lisansları
