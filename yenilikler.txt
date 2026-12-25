@@ -1,6 +1,5 @@
-# 1.2.0
-Gecenin Emri: her gün herkese aynı görev, iki zor kural, kendi rekoru.
-Koşu bitince seni kimin yaraladığını, neyle vurduğunu görürsün.
-Sicil: bütün koşuların toplamı. Nişangâh ve gösterge senin istediğin gibi.
-Launcher bozuk dosyayı onarır, oyunu taşır, eski notları gösterir.
-İtfaiyeci patlama ve asitten %40 az yara alır. Boş açılan launcher düzeldi.
+# 1.2.1
+Arkadaşınla oynarken aranızdaki gecikme ms olarak görünür.
+Oyun online: arkadaşınla iki kişi oynayabilirsin.
+1.2.0 ile: Gecenin Emri, hasar dökümü, sicil, nişangâh ayarı.
+İkinizin de sürümü aynı olmalı.

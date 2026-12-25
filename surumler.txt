@@ -1,3 +1,8 @@
+# 1.2.1
+Arkadaşınla oynarken aranızdaki gecikme ms olarak görünür.
+Oyun online: arkadaşınla iki kişi oynayabilirsin.
+İkinizin de sürümü aynı olmalı.
+
 # 1.2.0
 Gecenin Emri: her gün herkese aynı görev, iki zor kural, kendi rekoru.
 Koşu bitince seni kimin yaraladığını, neyle vurduğunu görürsün.
