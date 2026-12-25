@@ -1,6 +1,5 @@
-# 1.0.0
-Arkadaşınla oyna: iki kişi, kodla, doğrudan bağlantı.
-İki yeni harita (Metro, Benzinlik) ve dördüncü patron: Makinist.
-Cepler: bomba, molotof, taret, barikat, mayın. Her askere özel yetenek.
-Mühendis, Alev Makinesi, Pala; üç zorluk, 18 başarım, kıyafetler.
-Köpekler, sürünenler, Yıkıcı ve seçkinler. Artık kimse ölümsüz değil.
+# 1.0.1
+Modem kapıyı açmasa da çoğu evde arkadaşınla oynarsın, ayar gerekmez.
+Oda kur, kodu gönder; onun ekranında çıkan kodu da sen yapıştır.
+Modem izin veriyorsa tek kod yine yeter.
+İkiniz de 1.0.1 olmalısınız.
