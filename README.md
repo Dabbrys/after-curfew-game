@@ -59,8 +59,17 @@ Patronlar Türkçe konuşur.
 - **On Dalga:** sonunda patron var.
 - **Sonsuz:** sabah yok. Her gece başka bir bela: koşu gecesi, kuşatma, asit gecesi, elektrik kesintisi ve dördü daha.
 - **Gecenin Emri:** her gün herkese aynı, değişen kurallar.
-- **Online iki kişi:** biri oda kurar, altı harfli kodu arkadaşına verir. Düşeni arkadaşı kaldırır. İkinizin de sürümü aynı olmalı.
+- **Online iki kişi:** arkadaşını listeden davet et ya da altı harfli oda kodunu söyle. Düşeni arkadaşı kaldırır. İkinizin de sürümü aynı olmalı.
 - Üç zorluk: Kolay, Normal, Kâbus.
+
+### Arkadaş listesi
+
+1. Ana menüde **Arkadaşınla oyna**, sonra **Arkadaşlarım**. Adını yaz.
+2. On harfli arkadaş kodunu arkadaşına gönder. Kod hep aynı kalır.
+3. O seni ekleyince isteği kabul et. İkiniz de birbirinizi ekleyince çevrimiçi görünürsünüz.
+4. **Davet et**'e bas. Onda bir pencere çıkar, **Katıl** deyince aynı odadasınız. Kod yazmak gerekmez.
+
+Ad yazmadıysan kimseye görünmezsin.
 
 ## Kontroller
 
