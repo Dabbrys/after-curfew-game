@@ -14,6 +14,7 @@
 | El bombası, pala, balyoz, çalar saat, fener, cephane kutusu, bahçe cücesi ve öteki eşya | [Poly Haven](https://polyhaven.com) | Poly Haven | CC0 |
 | Harita eşyası, dokular | [Poly Haven](https://polyhaven.com), [ayna](https://github.com/zuujis-cc0) | Poly Haven | CC0 |
 | Tabela yazı tipleri (Oswald, Permanent Marker) | [Fontsource](https://fontsource.org) | Vernon Adams ve katkıcılar; Font Diner | OFL 1.1; Apache 2.0 |
+| Noto Sans SC, Devanagari, Arabic (Çince, Hintçe, Arapça harfler; kesilmiş) | [Google Fonts](https://github.com/google/fonts) | The Noto Project Authors | OFL 1.1 |
 | Silah sesleri | [Freesound](https://freesound.org), mini-cry deposundan | ninebilly, michorvath, lensflare8642, hyperix6, SuperPhat, jackthemurray | CC0 |
 | Zombi ve insan sesleri | [OpenGameArt](https://opengameart.org) | Darsycho, Vinrax, thebardofblasphemy | CC0 |
 | Yağmur, gök gürültüsü | OpenGameArt | Kresiek The Furry, WuxiaScrub | CC0 |

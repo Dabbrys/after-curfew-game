@@ -1,6 +1,6 @@
-# 1.2.3
-Arkadaş listesi geldi: kodunla ekle, çevrimiçi olunca tek tuşla davet et.
-Online: durmadan büyüyen Şişkin düzeldi, bağlantı ve eşitleme daha kararlı.
-Özel yeteneğin çalıştığı belli olur. Görünmez duvarların yerinde barikat var.
-Elektrik kesilince gerçekten karanlık. Kan, ateş ve hurda yenilendi.
-Silah dengesi: Pompalı ve Nişancı güçlendi, Tüfek biraz kısıldı.
+# 1.6.0
+Beş kişiye kadar oyna: hurda ve deneyim herkese eşit, takma adlar baş üstünde.
+Yeni modlar: Bölümler ve ucu olmayan Otopark. Yeni askerler: Ninja ve Kaçakçı.
+Karaborsada ürün kilitle, dolu cebi değiştir, indirimi gör. Epik ve Efsane girişi.
+Altı dil: Türkçe, English, Español, 中文, हिन्दी, العربية. Her ekran kolla gezilir.
+Maraton, Susturucu ve nişangâh düzeldi. Varil, alev, isabet ve patron sesi yenilendi.
