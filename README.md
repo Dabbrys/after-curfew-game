@@ -33,7 +33,7 @@ Program imzalı değil. Windows uyarırsa: **Ek bilgi**, sonra **Yine de çalı�
 | İtfaiyeci | Balta | **Kapı Kıran:** öne atılır, savurur |
 | Bordo Bereli | Nişancı Tüfeği | **Tek Nefes:** sonraki 3 vuruş kesin kritik |
 | Mühendis | Pompalı | **Seyyar Taret:** önüne 50 mermilik taret kurar |
-| Ninja | Fırlatma Yıldızı | **Yıldız Fırtınası:** 12 saniyede bir kendiliğinden 15 yıldız saçar, 3 kat hasar |
+| Ninja | Fırlatma Yıldızı | **Yıldız Fırtınası:** dört bir yana 15 yıldız saçar, 3 kat hasar |
 | Kaçakçı | Pala | **Sis Perdesi:** sis bırakır, içindekiler 2 saniye seni bulamaz. Karaborsada ucuza alır |
 
 Her askerin üç kıyafeti var; ikisi oynadıkça açılır.
