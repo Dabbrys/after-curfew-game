@@ -1,3 +1,9 @@
+# 1.6.1
+Bölümler: silahın, eşyaların, cebin ve hurdan artık sonraki bölüme seninle gelir.
+Yetenekler her bölümde yeniden seçilir. Ölünce bölüme girdiğin eşyayla başlarsın.
+Bölümlerin dengesi yeniden kuruldu: fiyatlar ve zombiler bölümle birlikte güçlenir.
+İleri bölümlerde silahının seviyesi artık dördün üstüne çıkabilir.
+
 # 1.6.0
 Beş kişiye kadar oyna: hurda ve deneyim herkese eşit, takma adlar baş üstünde.
 Yeni modlar: Bölümler ve ucu olmayan Otopark. Yeni askerler: Ninja ve Kaçakçı.

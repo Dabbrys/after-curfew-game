@@ -1,6 +1,5 @@
-# 1.6.0
-Beş kişiye kadar oyna: hurda ve deneyim herkese eşit, takma adlar baş üstünde.
-Yeni modlar: Bölümler ve ucu olmayan Otopark. Yeni askerler: Ninja ve Kaçakçı.
-Karaborsada ürün kilitle, dolu cebi değiştir, indirimi gör. Epik ve Efsane girişi.
-Altı dil: Türkçe, English, Español, 中文, हिन्दी, العربية. Her ekran kolla gezilir.
-Maraton, Susturucu ve nişangâh düzeldi. Varil, alev, isabet ve patron sesi yenilendi.
+# 1.6.1
+Bölümler: silahın, eşyaların, cebin ve hurdan artık sonraki bölüme seninle gelir.
+Yetenekler her bölümde yeniden seçilir. Ölünce bölüme girdiğin eşyayla başlarsın.
+Bölümlerin dengesi yeniden kuruldu: fiyatlar ve zombiler bölümle birlikte güçlenir.
+İleri bölümlerde silahının seviyesi artık dördün üstüne çıkabilir.
