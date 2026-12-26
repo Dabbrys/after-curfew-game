@@ -33,8 +33,8 @@ Program imzalı değil. Windows uyarırsa: **Ek bilgi**, sonra **Yine de çalı�
 | İtfaiyeci | Balta | **Kapı Kıran:** öne atılır, savurur |
 | Bordo Bereli | Nişancı Tüfeği | **Tek Nefes:** sonraki 3 vuruş kesin kritik |
 | Mühendis | Pompalı | **Seyyar Taret:** önüne 50 mermilik taret kurar |
-| Ninja | Fırlatma Yıldızı | **Yıldız Fırtınası:** dört bir yana 15 yıldız saçar, 3 kat hasar |
-| Kaçakçı | Pala | **Sis Perdesi:** sis bırakır, içindekiler 2 saniye seni bulamaz. Karaborsada ucuza alır |
+| Ninja | Fırlatma Yıldızı | **Yıldız Fırtınası:** dönerek dört bir yana 15 yıldız savurur, 3 kat hasar |
+| Kaçakçı | Pala | **Sis Perdesi:** 3 saniye duran sis bırakır, içindekiler seni bulamaz. Karaborsada ucuza alır |
 
 Her askerin üç kıyafeti var; ikisi oynadıkça açılır.
 
@@ -64,7 +64,7 @@ Patronlar Türkçe konuşur, altyazı seçtiğin dilde çıkar.
 - **Bölümler:** beş dalga, sonunda patron. Her bölümde bölge değişir, zorluk artar. Silahın, eşyaların ve hurdan seninle gelir, yetenekler yeniden seçilir. Ölürsen o bölümün başından sürdürürsün.
 - **Uçsuz:** kenarı olmayan Otopark'ta sabahsız bir gece.
 - **Gecenin Emri:** her gün herkese aynı, değişen kurallar.
-- **Online, beş kişiye kadar:** arkadaşlarını listeden davet et ya da altı harfli oda kodunu söyle. Hurda, deneyim ve bonuslar herkese eşit. Düşeni arkadaşı kaldırır. Herkesin sürümü aynı olmalı.
+- **Online, beş kişiye kadar:** arkadaşlarını listeden davet et ya da altı harfli oda kodunu söyle. Hurda, deneyim ve bonuslar herkese eşit. Ekrandan çıkan arkadaşının yönü ve uzaklığı kenarda görünür. Düşeni arkadaşı kaldırır. Herkesin sürümü aynı olmalı.
 - Üç zorluk: Kolay, Normal, Kâbus.
 
 ### Arkadaş listesi
