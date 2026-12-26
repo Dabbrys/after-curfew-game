@@ -61,7 +61,7 @@ Patronlar Türkçe konuşur, altyazı seçtiğin dilde çıkar.
 
 - **On Dalga:** sonunda patron var.
 - **Sonsuz:** sabah yok. Her gece başka bir bela: koşu gecesi, kuşatma, asit gecesi, elektrik kesintisi ve fazlası.
-- **Bölümler:** beş dalga, sonunda patron. Her bölümde bölge değişir, zorluk artar. Ölürsen o bölümün başından sürdürürsün.
+- **Bölümler:** beş dalga, sonunda patron. Her bölümde bölge değişir, zorluk artar. Silahın, eşyaların ve hurdan seninle gelir, yetenekler yeniden seçilir. Ölürsen o bölümün başından sürdürürsün.
 - **Uçsuz:** kenarı olmayan Otopark'ta sabahsız bir gece.
 - **Gecenin Emri:** her gün herkese aynı, değişen kurallar.
 - **Online, beş kişiye kadar:** arkadaşlarını listeden davet et ya da altı harfli oda kodunu söyle. Hurda, deneyim ve bonuslar herkese eşit. Düşeni arkadaşı kaldırır. Herkesin sürümü aynı olmalı.
