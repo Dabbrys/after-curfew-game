@@ -2,7 +2,7 @@
 
 Sokağa çıkma yasağı başladı. Dışarıda kalan sensin.
 
-Yukarıdan bakılan 3D zombi oyunu. Kısa dalgalar, arada karaborsa. Tek başına ya da **online**, arkadaşınla iki kişi oynanır.
+Yukarıdan bakılan 3D zombi oyunu. Kısa dalgalar, arada karaborsa. Tek başına ya da **online**, beş kişiye kadar oynanır.
 
 ## İndir
 
@@ -12,7 +12,7 @@ Yukarıdan bakılan 3D zombi oyunu. Kısa dalgalar, arada karaborsa. Tek başın
 |---|---|
 | Sistem | Windows 10 / 11, 64 bit |
 | Ekran kartı | Vulkan destekli |
-| Dil | Türkçe |
+| Dil | Türkçe, English, Español, 中文, हिन्दी, العربية |
 | Ücret | Ücretsiz |
 
 Program imzalı değil. Windows uyarırsa: **Ek bilgi**, sonra **Yine de çalıştır**.
@@ -33,6 +33,8 @@ Program imzalı değil. Windows uyarırsa: **Ek bilgi**, sonra **Yine de çalı�
 | İtfaiyeci | Balta | **Kapı Kıran:** öne atılır, savurur |
 | Bordo Bereli | Nişancı Tüfeği | **Tek Nefes:** sonraki 3 vuruş kesin kritik |
 | Mühendis | Pompalı | **Seyyar Taret:** önüne 50 mermilik taret kurar |
+| Ninja | Fırlatma Yıldızı | **Yıldız Fırtınası:** 12 saniyede bir kendiliğinden 15 yıldız saçar, 3 kat hasar |
+| Kaçakçı | Pala | **Sis Perdesi:** sis bırakır, içindekiler 2 saniye seni bulamaz. Karaborsada ucuza alır |
 
 Her askerin üç kıyafeti var; ikisi oynadıkça açılır.
 
@@ -44,12 +46,13 @@ Her askerin üç kıyafeti var; ikisi oynadıkça açılır.
 | Liman | Kar, konteyner koridorları, gözcü ışığı | Zokacı ya da Kasap |
 | Metro | Dar peron. Tren hâlâ çalışıyor | Makinist |
 | Benzinlik | Açık alan, altı pompa, bir kıvılcım | Albay ya da Kasap |
+| Otopark | Ucu yok: hangi yöne yürürsen yürü sürer. Yalnız Uçsuz modunda | Albay, Kasap ya da Zokacı |
 
-Patronlar Türkçe konuşur.
+Patronlar Türkçe konuşur, altyazı seçtiğin dilde çıkar.
 
 ### Rakamlarla
 
-- 5 asker, 8 silah, 4 bölge, 4 patron
+- 7 asker, 9 silah, 5 bölge, 4 patron
 - 54 yetenek, dört nadirlik: Sıradan, Nadir, Epik, Efsane
 - 37 teçhizat, 4 silah parçası, 6 lanetli mal, 10 cephane ve kurulan eşya
 - 10 çeşit zombi, 18 başarım
@@ -57,9 +60,11 @@ Patronlar Türkçe konuşur.
 ### Modlar
 
 - **On Dalga:** sonunda patron var.
-- **Sonsuz:** sabah yok. Her gece başka bir bela: koşu gecesi, kuşatma, asit gecesi, elektrik kesintisi ve dördü daha.
+- **Sonsuz:** sabah yok. Her gece başka bir bela: koşu gecesi, kuşatma, asit gecesi, elektrik kesintisi ve fazlası.
+- **Bölümler:** beş dalga, sonunda patron. Her bölümde bölge değişir, zorluk artar. Ölürsen o bölümün başından sürdürürsün.
+- **Uçsuz:** kenarı olmayan Otopark'ta sabahsız bir gece.
 - **Gecenin Emri:** her gün herkese aynı, değişen kurallar.
-- **Online iki kişi:** arkadaşını listeden davet et ya da altı harfli oda kodunu söyle. Düşeni arkadaşı kaldırır. İkinizin de sürümü aynı olmalı.
+- **Online, beş kişiye kadar:** arkadaşlarını listeden davet et ya da altı harfli oda kodunu söyle. Hurda, deneyim ve bonuslar herkese eşit. Düşeni arkadaşı kaldırır. Herkesin sürümü aynı olmalı.
 - Üç zorluk: Kolay, Normal, Kâbus.
 
 ### Arkadaş listesi
@@ -69,7 +74,7 @@ Patronlar Türkçe konuşur.
 3. O seni ekleyince isteği kabul et. İkiniz de birbirinizi ekleyince çevrimiçi görünürsünüz.
 4. **Davet et**'e bas. Onda bir pencere çıkar, **Katıl** deyince aynı odadasınız. Kod yazmak gerekmez.
 
-Ad yazmadıysan kimseye görünmezsin.
+Takma adın oyunda başının üstünde yazar; ne zaman görüneceğini **Ayarlar, Oyun** kısmından seçersin. Ad yazmadıysan kimseye görünmezsin.
 
 ## Kontroller
 
@@ -80,12 +85,14 @@ Ad yazmadıysan kimseye görünmezsin.
 | Nişanı kendin al | Fare sol tuşu basılı | Sağ çubuk |
 | Özel yetenek | F ya da Boşluk | Y ya da LT |
 | Cepteki eşya | Q ve E | LB ve X |
+| Karaborsada ürün kilitle | L ya da kilide tıkla | X |
+| Daveti kabul et / geri çevir | J / N | Y / X |
 | Durdur | Esc ya da P | Start |
 | FPS göster / tam ekran | F3 / F11 | |
 
 ## Görüntü
 
-NVIDIA DLSS ve AMD FSR desteği, ayarlanabilir kalite, nişangâh, arayüz boyu ve kolay seçilen uyarı renkleri.
+NVIDIA DLSS ve AMD FSR desteği, ayarlanabilir kalite, nişangâh, arayüz boyu ve kolay seçilen uyarı renkleri. Dil: **Ayarlar, Oyun**. Launcher'ın dili sağ alttaki düğmeden değişir.
 
 ## Sık sorulan
 
