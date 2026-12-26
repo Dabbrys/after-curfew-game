@@ -1,3 +1,10 @@
+# 1.7.0
+Ateş varili baştan yapıldı: içi boş, odunu ve közü var, alev artık içinden çıkıyor.
+Denge yeniden kuruldu: üç zorluk ve bütün modlar, bir kişiden beş kişiye kadar.
+Uçsuz ve ileri bölümler belirgin zorlaştı. Uçsuz'da geride kalan başka yandan gelir.
+Ninja'nın Yıldız Fırtınası artık tuşla. Zayıf kalan yetenek ve eşyalar güçlendi.
+Silah artık menzildeki patronu öne alır. Takımda zombiler göz önünde belirmez.
+
 # 1.6.1
 Bölümler: silahın, eşyaların, cebin ve hurdan artık sonraki bölüme seninle gelir.
 Yetenekler her bölümde yeniden seçilir. Ölünce bölüme girdiğin eşyayla başlarsın.
