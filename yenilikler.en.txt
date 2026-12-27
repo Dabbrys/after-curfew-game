@@ -1,4 +1,4 @@
-# 1.8.2
-The game does less work on phones; the picture is the same.
-Phones need the new app: install AfterCurfew.apk over the old one, once.
-The new app no longer lowers the screen speed by itself.
+# 1.8.3
+On phones the game asks for more speed when frames come late (Android 12+).
+The dark edge of the screen is lighter to draw and looks the same.
+The speed check now measures real play too. No new APK is needed.

@@ -1,4 +1,4 @@
-# 1.8.2
-El juego trabaja menos en el móvil; la imagen es la misma.
-El móvil necesita la app nueva: instala AfterCurfew.apk encima, una sola vez.
-La app nueva ya no baja sola la velocidad de la pantalla.
+# 1.8.3
+En el móvil el juego pide más velocidad si va tarde (Android 12+).
+El borde oscuro de la pantalla cuesta menos y se ve igual.
+La medición también mide jugando. No hace falta otra APK.
