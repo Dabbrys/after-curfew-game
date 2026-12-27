@@ -1,4 +1,2 @@
-# 1.7.3
-El launcher tiene nuevo diseño: portada viva y todos los ajustes en una página.
-Al descargar una versión ves el tiempo que queda; la ventana avisa al terminar.
-Las novedades llegan ahora en tu idioma.
+# 1.7.4
+Detrás del launcher se ve ahora el propio juego: cuatro lugares, cuatro soldados.

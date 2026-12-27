@@ -1,3 +1,6 @@
+# 1.7.4
+Launcher'ın arkasında artık oyunun kendisi oynuyor: dört yer, dört asker.
+
 # 1.7.3
 Launcher baştan tasarlandı: canlı kapak, bütün ayarlar tek sayfada.
 Yeni sürüm inerken kalan süreyi görürsün, bitince pencere haber verir.
