@@ -1,4 +1,4 @@
-# 1.8.3
-En el móvil el juego pide más velocidad si va tarde (Android 12+).
-El borde oscuro de la pantalla cuesta menos y se ve igual.
-La medición también mide jugando. No hace falta otra APK.
+# 1.8.4
+Corregida la lentitud al caminar en el móvil: se prepara durante la carga.
+El primer inicio de un mapa puede tardar hasta 25 s en el móvil; luego menos.
+También se corrigió la lentitud al llegar la niebla.

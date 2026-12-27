@@ -1,4 +1,4 @@
-# 1.8.3
-Telefonda oyun, kare geciktiğinde telefondan daha yüksek hız ister (Android 12+).
-Ekran kenarı karartması daha hafif çizilir; görünüşü aynı.
-Hız ölçümü artık oynanırken de ölçer. APK'yı yeniden kurmak gerekmez.
+# 1.8.4
+Telefonda yürürken gelen yavaşlama giderildi: hazırlık artık yükleme ekranında.
+Bir haritanın telefonda ilk açılışı 25 saniyeye kadar sürebilir, sonrakiler kısalır.
+Sis bastığında oluşan yavaşlama da giderildi.

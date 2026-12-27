@@ -1,4 +1,4 @@
-# 1.8.3
-On phones the game asks for more speed when frames come late (Android 12+).
-The dark edge of the screen is lighter to draw and looks the same.
-The speed check now measures real play too. No new APK is needed.
+# 1.8.4
+Fixed the slowdown while walking on phones: it is now prepared while loading.
+A map's first start on a phone may take up to 25 seconds; later ones are shorter.
+The slowdown when fog rolls in is fixed as well.
