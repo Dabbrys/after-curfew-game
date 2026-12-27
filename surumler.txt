@@ -1,3 +1,9 @@
+# 1.7.8
+Online için lobi: herkes askeriyle ve kıyafetiyle gerçek sokakta yan yana durur.
+Oda kurunca lobi hemen açılır, koşu bitince herkes lobiye döner.
+Askerini ve kıyafetini oklarla değiştir, arkadaşların anında görür.
+Altı hazır söz; herkes kendi dilinde okur. Oda sahibi birini çıkarabilir.
+
 # 1.7.7
 7 hareketli görünüm: Son Emir, Nabız, Köz, Ayaz, Kısa Devre, Duman, Katran.
 Her askerin kendi zor işi var, bitirince görünümü açılır. Güç vermez.

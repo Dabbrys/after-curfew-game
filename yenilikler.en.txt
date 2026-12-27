@@ -1,5 +1,5 @@
-# 1.7.7
-7 moving outfits: Last Order, Pulse, Embers, Hard Frost, Short Circuit, Smoke, Tar.
-Each soldier has one hard task that opens theirs. Looks only, no power.
-Achievements now have a second page: "Hard ones".
-Settings, Picture: moving outfits can be switched off.
+# 1.7.8
+A lobby for online play: everybody stands side by side in the real street.
+It opens as soon as you host, and after a run everybody returns to it.
+Change soldier and outfit with the arrows; your friends see it at once.
+Six quick sayings, read in each one's own language. The host can remove players.

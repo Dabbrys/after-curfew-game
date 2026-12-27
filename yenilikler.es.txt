@@ -1,5 +1,5 @@
-# 1.7.7
-7 atuendos vivos: Última orden, Pulso, Brasas, Helada, Cortocircuito, Humo, Alquitrán.
-Cada soldado abre el suyo con un reto difícil. Solo cambia el aspecto.
-Los logros tienen una segunda página: "Retos difíciles".
-Ajustes, Imagen: los atuendos vivos se pueden apagar.
+# 1.7.8
+Sala para el modo online: todos juntos en la calle real, con su atuendo.
+Se abre al crear la sala, y al acabar la partida todos vuelven a ella.
+Cambia de soldado y atuendo con las flechas; tus amigos lo ven al momento.
+Seis frases rápidas en el idioma de cada uno. El anfitrión puede echar.
