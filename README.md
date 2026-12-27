@@ -10,10 +10,16 @@ Yukarıdan bakılan 3D zombi oyunu. Kısa dalgalar, arada karaborsa. Tek başın
 
 | | |
 |---|---|
-| Sistem | Windows 10 / 11, 64 bit |
+| Sistem | Windows 10 / 11, 64 bit; Android (Vulkan, 64 bit) |
 | Ekran kartı | Vulkan destekli |
 | Dil | Türkçe, English, Español, 中文, हिन्दी, العربية |
 | Ücret | Ücretsiz |
+
+### Android
+
+**[AfterCurfew.apk](https://github.com/Dabbrys/after-curfew-game/raw/main/AfterCurfew.apk)** dosyasını telefonuna indir ve aç. Telefon "bilinmeyen kaynak" izni isterse ver. Uygulama küçüktür (30 MB); oyunu (yaklaşık 310 MB) ilk açılışta kendisi indirir, sonraki sürümleri de. Vulkan destekli, 64 bit bir telefon ister. Bilgisayardaki arkadaşlarınla aynı odada oynarsın; ikinizin sürümü aynı olmalı.
+
+### Windows uyarısı
 
 Program imzalı değil. Windows uyarırsa: **Ek bilgi**, sonra **Yine de çalıştır**.
 
