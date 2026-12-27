@@ -1,4 +1,5 @@
-# 1.7.6
-Las actualizaciones ya no se atascan ni se descargan otra vez.
-El menú principal muestra la versión en la esquina.
-El launcher busca versiones nuevas por sí solo mientras está abierto.
+# 1.7.7
+7 atuendos vivos: Última orden, Pulso, Brasas, Helada, Cortocircuito, Humo, Alquitrán.
+Cada soldado abre el suyo con un reto difícil. Solo cambia el aspecto.
+Los logros tienen una segunda página: "Retos difíciles".
+Ajustes, Imagen: los atuendos vivos se pueden apagar.

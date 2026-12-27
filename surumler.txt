@@ -1,3 +1,9 @@
+# 1.7.7
+7 hareketli görünüm: Son Emir, Nabız, Köz, Ayaz, Kısa Devre, Duman, Katran.
+Her askerin kendi zor işi var, bitirince görünümü açılır. Güç vermez.
+Başarımlar iki sayfa oldu: "Zor işler" yenisi.
+Ayarlar, Görüntü: hareketli görünümler kapatılabilir.
+
 # 1.7.6
 Güncelleme artık "oyun açık" diye takılmaz, aynı şeyi yeniden indirmez.
 Ana menünün köşesinde sürüm numarası yazar.
