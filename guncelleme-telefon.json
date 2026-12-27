@@ -1,51 +1,60 @@
 {
- "version": "1.8.2",
+ "version": "1.8.3",
  "app": 2,
  "updates": [
   {
    "from": "",
    "files": [
-    "t1.8.2-tam.1",
-    "t1.8.2-tam.2",
-    "t1.8.2-tam.3",
-    "t1.8.2-tam.4",
-    "t1.8.2-tam.5",
-    "t1.8.2-tam.6",
-    "t1.8.2-tam.7"
+    "t1.8.3-tam.1",
+    "t1.8.3-tam.2",
+    "t1.8.3-tam.3",
+    "t1.8.3-tam.4",
+    "t1.8.3-tam.5",
+    "t1.8.3-tam.6",
+    "t1.8.3-tam.7"
    ],
-   "size": 306052221,
-   "room": 1031106122,
-   "sha256": "522b82512830a22e5e2edd08d3a803cf37cad53250a370c6fd996d2a08279633"
+   "size": 306057122,
+   "room": 1031120756,
+   "sha256": "3fc4e3d0239bc506b5e5cafdd014f6ed60567cc71a6481d440f2196f785f4039"
   },
   {
    "from": "1.7.8",
    "files": [
-    "t1.8.2-den-1.7.8.1"
+    "t1.8.3-den-1.7.8.1"
    ],
-   "size": 338787,
-   "room": 419679254,
-   "sha256": "4c52a90db0a4becaba3f121801bcc2fffe772c84084304b3a772b5d36074b06b"
+   "size": 342658,
+   "room": 419691828,
+   "sha256": "733a1fa340cf32fd5c3fba5382231843e53abc9a8bfe123ffddf44d228933388"
   },
   {
    "from": "1.8.0",
    "files": [
-    "t1.8.2-den-1.8.0.1"
+    "t1.8.3-den-1.8.0.1"
    ],
-   "size": 338787,
-   "room": 419679254,
-   "sha256": "4f43310899997e5ce6574ffe3f915b5362cf16208f1a270def7303d4d8783dee"
+   "size": 342660,
+   "room": 419691832,
+   "sha256": "a4ccc1285d180099d0fa6fcf428f0e17e3a9dac8fa8734627c288b632f95bcfb"
   },
   {
    "from": "1.8.1",
    "files": [
-    "t1.8.2-den-1.8.1.1"
+    "t1.8.3-den-1.8.1.1"
    ],
-   "size": 333474,
-   "room": 419668628,
-   "sha256": "22f94fcada42ceeaad3d8fc230dfc5be85ce747b7a8f3195e1dba225bc634d60"
+   "size": 342724,
+   "room": 419691960,
+   "sha256": "61a25d79757c1db5c79c8b465741a523a1f603a8ef0d59c5c8abdd3a34eb1748"
+  },
+  {
+   "from": "1.8.2",
+   "files": [
+    "t1.8.3-den-1.8.2.1"
+   ],
+   "size": 248946,
+   "room": 419504404,
+   "sha256": "aad7289ddcb26a82e9e8b5d8d17b343238d4f2259beb95189aa28c39f29f49b3"
   }
  ],
  "files": {
-  "oyun.pck": "34de70364b222844c34452493463f87052563a5135a645537e28298c43cc9673"
+  "oyun.pck": "64beed5d80a9818123c775e789b17e1b08bfd90f816d31bab1cdf6b4d31b36fd"
  }
 }
