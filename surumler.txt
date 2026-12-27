@@ -1,3 +1,8 @@
+# 1.7.3
+Launcher baştan tasarlandı: canlı kapak, bütün ayarlar tek sayfada.
+Yeni sürüm inerken kalan süreyi görürsün, bitince pencere haber verir.
+Sürüm notları artık seçtiğin dilde gelir.
+
 # 1.7.2
 Molotof baştan yapıldı: dökülen benzin gerçekten yanar, kızıllaşarak söner.
 33 karaborsa resmi yenilendi: her resim artık adını gösterir.

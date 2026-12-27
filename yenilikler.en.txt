@@ -1,0 +1,4 @@
+# 1.7.3
+The launcher has been redesigned: a living cover, and all settings on one page.
+While a new version downloads you see the time left; the window tells you when it is done.
+Release notes now come in the language you choose.
