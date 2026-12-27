@@ -1,2 +1,6 @@
-# 1.7.4
-The game itself now plays behind the launcher: four places, four soldiers.
+# 1.7.5
+Online: your friend's shots, blows and skills start where you see him, and are heard.
+Online: a zombie far from you no longer hurts you; the game survives a short loss of connection.
+Sounds come from their side; your own gun is always heard.
+Screen shake no longer builds up in late waves.
+49 new lines for the bosses, and a new voice for the Driver.

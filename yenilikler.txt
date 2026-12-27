@@ -1,2 +1,6 @@
-# 1.7.4
-Launcher'ın arkasında artık oyunun kendisi oynuyor: dört yer, dört asker.
+# 1.7.5
+Online: arkadaşının atışı, savuruşu ve yeteneği tam gördüğün yerden çıkar ve duyulur.
+Online: uzakta duran zombi yaralamaz; bağlantı kısa kopsa da oyun sürer.
+Sesler geldiği yönden duyulur; kendi silahının sesi hiç yutulmaz.
+Ekran sarsıntısı ileri dalgalarda birikmez, göz yormaz.
+Patronlara 49 yeni replik; Makinist'in sesi yenilendi.
