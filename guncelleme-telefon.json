@@ -1,0 +1,33 @@
+{
+ "version": "1.8.0",
+ "app": 1,
+ "updates": [
+  {
+   "from": "",
+   "files": [
+    "t1.8.0-tam.1",
+    "t1.8.0-tam.2",
+    "t1.8.0-tam.3",
+    "t1.8.0-tam.4",
+    "t1.8.0-tam.5",
+    "t1.8.0-tam.6",
+    "t1.8.0-tam.7"
+   ],
+   "size": 306045528,
+   "room": 1031085420,
+   "sha256": "ecb87d8305c0e765b86030169bab4832b2ad9741e1d7af72e4207ea80495e3b3"
+  },
+  {
+   "from": "1.7.8",
+   "files": [
+    "t1.8.0-den-1.7.8.1"
+   ],
+   "size": 142107,
+   "room": 419278578,
+   "sha256": "ddf16b64e4a5a8aa5769822aabb24e7817eeb848c6d977dba5dd7586363ca68d"
+  }
+ ],
+ "files": {
+  "oyun.pck": "7f5a89160f09def5dd8d2ebf431de19ca8559e0e418b0910897dd08c2a97e401"
+ }
+}
