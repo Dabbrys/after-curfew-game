@@ -1,6 +1,5 @@
-# 1.7.1
-Kaçakçı'nın sisi artık görünür: 3 saniye durur, içine giren zombi seni kaybeder.
-Ninja'nın yıldız fırtınası ve fırlatışı baştan yapıldı: dönerek herkese savurur.
-Otoparkta görünmeyen hurda, deneyim ve gölgeler düzeldi.
-Bölümler baştan itibaren daha zor; epik ve efsane yetenekler daha seyrek çıkar.
-Ekrandan çıkan arkadaşın kenarda görünür: portresi, yönü, uzaklığı ve canı.
+# 1.7.2
+Molotof baştan yapıldı: dökülen benzin gerçekten yanar, kızıllaşarak söner.
+33 karaborsa resmi yenilendi: her resim artık adını gösterir.
+Köşedeki hurda simgesi, yerden topladığın dişlinin aynısı.
+Altı açıklama düzeltildi; yazan her sayı oyundaki değerle birebir aynı.
