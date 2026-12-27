@@ -1,4 +1,4 @@
-# 1.8.1
-La interfaz es más ligera de dibujar en el móvil.
-Se quitó el límite de 60 FPS en el móvil; elígelo en los ajustes de imagen.
-Medición de velocidad en el móvil: toca la línea de FPS en una oleada.
+# 1.8.2
+El juego trabaja menos en el móvil; la imagen es la misma.
+El móvil necesita la app nueva: instala AfterCurfew.apk encima, una sola vez.
+La app nueva ya no baja sola la velocidad de la pantalla.

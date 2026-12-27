@@ -1,4 +1,4 @@
-# 1.8.1
-The interface is lighter to draw on phones.
-The 60 FPS limit on phones is gone; choose your own in the picture settings.
-Speed check on phones: tap the FPS line during a wave.
+# 1.8.2
+The game does less work on phones; the picture is the same.
+Phones need the new app: install AfterCurfew.apk over the old one, once.
+The new app no longer lowers the screen speed by itself.

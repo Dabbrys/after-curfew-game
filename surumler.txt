@@ -1,3 +1,8 @@
+# 1.8.2
+Telefonda oyun daha az işlem yapar; görüntü aynı kaldı.
+Telefon uygulamasının yenisi gerekiyor: AfterCurfew.apk dosyasını bir kez üstüne kur.
+Yeni uygulama ekran hızını kendiliğinden düşürmez.
+
 # 1.8.1
 Telefonda arayüz daha hafif çizilir.
 Telefondaki 60 FPS sınırı kalktı; Ayarlar, Görüntü bölümünden seçilebilir.
