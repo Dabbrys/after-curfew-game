@@ -1,5 +1,4 @@
-# 1.7.8
-A lobby for online play: everybody stands side by side in the real street.
-It opens as soon as you host, and after a run everybody returns to it.
-Change soldier and outfit with the arrows; your friends see it at once.
-Six quick sayings, read in each one's own language. The host can remove players.
+# 1.8.0
+Android version: phones and computers play together in one room.
+On the phone a small app fetches the game and its updates by itself.
+A friend who looks at something else on his phone is waited for, 90 seconds.

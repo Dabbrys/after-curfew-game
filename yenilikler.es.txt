@@ -1,5 +1,4 @@
-# 1.7.8
-Sala para el modo online: todos juntos en la calle real, con su atuendo.
-Se abre al crear la sala, y al acabar la partida todos vuelven a ella.
-Cambia de soldado y atuendo con las flechas; tus amigos lo ven al momento.
-Seis frases rápidas en el idioma de cada uno. El anfitrión puede echar.
+# 1.8.0
+Versión para Android: móviles y ordenadores juegan en la misma sala.
+En el móvil, una app pequeña descarga el juego y sus actualizaciones.
+Si un amigo mira otra cosa en el móvil, se le espera 90 segundos.

@@ -1,3 +1,8 @@
+# 1.8.0
+Android sürümü: telefon ve bilgisayar aynı odada birlikte oynar.
+Telefondaki küçük uygulama oyunu ve güncellemelerini kendisi indirir.
+Telefonunda başka şeye bakan arkadaş 90 saniye beklenir, oyundan düşmez.
+
 # 1.7.8
 Online için lobi: herkes askeriyle ve kıyafetiyle gerçek sokakta yan yana durur.
 Oda kurunca lobi hemen açılır, koşu bitince herkes lobiye döner.
