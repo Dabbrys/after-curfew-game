@@ -1,6 +1,4 @@
-# 1.7.5
-Online: los disparos, golpes y habilidades de tu amigo salen de donde lo ves, y se oyen.
-Online: un zombi lejano ya no te hiere; el juego sigue tras un corte breve.
-Los sonidos vienen de su lado; tu arma siempre se oye.
-El temblor de pantalla ya no se acumula en oleadas avanzadas.
-49 frases nuevas para los jefes y nueva voz para el Maquinista.
+# 1.7.6
+Las actualizaciones ya no se atascan ni se descargan otra vez.
+El menú principal muestra la versión en la esquina.
+El launcher busca versiones nuevas por sí solo mientras está abierto.

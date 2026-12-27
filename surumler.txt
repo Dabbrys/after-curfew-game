@@ -1,3 +1,8 @@
+# 1.7.6
+Güncelleme artık "oyun açık" diye takılmaz, aynı şeyi yeniden indirmez.
+Ana menünün köşesinde sürüm numarası yazar.
+Launcher açık dururken de yeni sürüme kendisi bakar.
+
 # 1.7.5
 Online: arkadaşının atışı, savuruşu ve yeteneği tam gördüğün yerden çıkar ve duyulur.
 Online: uzakta duran zombi yaralamaz; bağlantı kısa kopsa da oyun sürer.
