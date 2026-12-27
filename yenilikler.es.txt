@@ -1,4 +1,4 @@
-# 1.8.0
-Versión para Android: móviles y ordenadores juegan en la misma sala.
-En el móvil, una app pequeña descarga el juego y sus actualizaciones.
-Si un amigo mira otra cosa en el móvil, se le espera 90 segundos.
+# 1.8.1
+La interfaz es más ligera de dibujar en el móvil.
+Se quitó el límite de 60 FPS en el móvil; elígelo en los ajustes de imagen.
+Medición de velocidad en el móvil: toca la línea de FPS en una oleada.

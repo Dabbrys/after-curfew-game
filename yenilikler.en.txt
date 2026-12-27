@@ -1,4 +1,4 @@
-# 1.8.0
-Android version: phones and computers play together in one room.
-On the phone a small app fetches the game and its updates by itself.
-A friend who looks at something else on his phone is waited for, 90 seconds.
+# 1.8.1
+The interface is lighter to draw on phones.
+The 60 FPS limit on phones is gone; choose your own in the picture settings.
+Speed check on phones: tap the FPS line during a wave.
