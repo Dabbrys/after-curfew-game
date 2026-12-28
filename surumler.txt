@@ -1,3 +1,9 @@
+# 1.8.8
+Zayıf ve ekran kartsız bilgisayarlar için Hafif çizim: FPS birkaç kat artar.
+Oyun böyle bir bilgisayarı kendisi tanır ve Hafif çizimle açılır.
+Hafif çizimde FPS düşünce çözünürlük kendiliğinden azalır.
+İstersen Ayarlar > Görüntü > Çizim'den değiştir. Güçlü kartlarda bir şey değişmez.
+
 # 1.8.7
 Arkadaşlarınla oynarken de oyunu duraklatabilirsin: herkes duraklatınca oyun durur.
 Biri duraklatmak isteyince ötekiler ekranın üstünde görür.
