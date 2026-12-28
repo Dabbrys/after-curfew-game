@@ -1,69 +1,78 @@
 {
- "version": "1.8.4",
+ "version": "1.8.5",
  "app": 2,
  "updates": [
   {
    "from": "",
    "files": [
-    "t1.8.4-tam.1",
-    "t1.8.4-tam.2",
-    "t1.8.4-tam.3",
-    "t1.8.4-tam.4",
-    "t1.8.4-tam.5",
-    "t1.8.4-tam.6",
-    "t1.8.4-tam.7"
+    "t1.8.5-tam.1",
+    "t1.8.5-tam.2",
+    "t1.8.5-tam.3",
+    "t1.8.5-tam.4",
+    "t1.8.5-tam.5",
+    "t1.8.5-tam.6",
+    "t1.8.5-tam.7"
    ],
-   "size": 306061903,
-   "room": 1031135534,
-   "sha256": "a5e1baadcb26efe5ea0bdcaa42e94276fc19463dfe2a2e99166a5baa9f5111f3"
+   "size": 306065377,
+   "room": 1031144914,
+   "sha256": "e1af7a00b0e475ccdb6beec4d5697ee7bbbc50726d6ee978a6c658b275871efe"
   },
   {
    "from": "1.7.8",
    "files": [
-    "t1.8.4-den-1.7.8.1"
+    "t1.8.5-den-1.7.8.1"
    ],
-   "size": 1099396,
-   "room": 421210520,
-   "sha256": "d3e35210caa0831dbac1b1bae5685a622e7733958316b2d2fd931e84737bf283"
+   "size": 1134939,
+   "room": 421284038,
+   "sha256": "beb6421e05cf99e9086ff4113de05c7d4c3739f52d3a74638ca5b3ac6fd47829"
   },
   {
    "from": "1.8.0",
    "files": [
-    "t1.8.4-den-1.8.0.1"
+    "t1.8.5-den-1.8.0.1"
    ],
-   "size": 1099399,
-   "room": 421210526,
-   "sha256": "0a308ea8463a37d95da27db9f42dd2b75f26abe42b614bb0fb658cd09f5f04cb"
+   "size": 1134940,
+   "room": 421284040,
+   "sha256": "4807e70ba49b0966970b97f041a29d533dea46ae53f37416d4bd14f844d3044e"
   },
   {
    "from": "1.8.1",
    "files": [
-    "t1.8.4-den-1.8.1.1"
+    "t1.8.5-den-1.8.1.1"
    ],
-   "size": 1099425,
-   "room": 421210578,
-   "sha256": "7ddc2be4ec7b12ee65fba0fb46b24a9764a342970cebf640d00076dd0b3d7df6"
+   "size": 1134972,
+   "room": 421284104,
+   "sha256": "d56837b56bd31c18b29408dd3c74598087aa6c18607505839b59d916a9ea8e11"
   },
   {
    "from": "1.8.2",
    "files": [
-    "t1.8.4-den-1.8.2.1"
+    "t1.8.5-den-1.8.2.1"
    ],
-   "size": 1005393,
-   "room": 421022514,
-   "sha256": "a3b690f8b46c976daa89a589d8e8b92ad73d3fafb657ce8175668140c310cc18"
+   "size": 1049559,
+   "room": 421113278,
+   "sha256": "4eb3f7c4805abd34478534563f914e5aaf87ae726e90824acef117d64654ec80"
   },
   {
    "from": "1.8.3",
    "files": [
-    "t1.8.4-den-1.8.3.1"
+    "t1.8.5-den-1.8.3.1"
    ],
-   "size": 952008,
-   "room": 420915744,
-   "sha256": "7ba95dd2403b0b09dbdb3aa77e4767ec0e4aa0540b134259b8598d0ecd594911"
+   "size": 996857,
+   "room": 421007874,
+   "sha256": "136c992b109491968a5785c7344c8cad96ab26be3677c9d6d21cc93e59b90ca6"
+  },
+  {
+   "from": "1.8.4",
+   "files": [
+    "t1.8.5-den-1.8.4.1"
+   ],
+   "size": 958330,
+   "room": 420930820,
+   "sha256": "88ee804c031a39dd8e375213a4c5e3dd67108638851d22a0df6e16fdc2ba9bdd"
   }
  ],
  "files": {
-  "oyun.pck": "1c363eaa2e27186efa60b34e83b0bc104fae8439fe28adeb907ab0de8ee7fc77"
+  "oyun.pck": "065651649421c9ad695d3a45b41861f0b53aba91b158eb72158425b312877564"
  }
 }
