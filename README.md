@@ -42,7 +42,9 @@ Program imzalı değil. Windows uyarırsa: **Ek bilgi**, sonra **Yine de çalı�
 | Ninja | Fırlatma Yıldızı | **Yıldız Fırtınası:** dönerek dört bir yana 15 yıldız savurur, 3 kat hasar |
 | Kaçakçı | Pala | **Sis Perdesi:** 3 saniye duran sis bırakır, içindekiler seni bulamaz. Karaborsada ucuza alır |
 
-Her askerin üç kıyafeti var; ikisi oynadıkça açılır.
+Son üçü oynadıkça açılır: Mühendis on dalgayı bitirince, Ninja bir koşuda 3 dalgayı yara almadan bitirince, Kaçakçı dükkânda toplam 3000 hurda harcayınca.
+
+Her askerin dört kıyafeti var; üçü oynadıkça açılır.
 
 ### Bölgeler ve patronlar
 
