@@ -1,6 +1,4 @@
-# 1.8.6
-New shop and card pictures; the submachine gun has been redesigned.
-Some names and notes now say exactly what the thing does.
-Your progress stays safe even if the game is cut off while saving.
-While waiting for friends you can start without them or leave the room.
-The launcher opens faster and rests while minimised.
+# 1.8.7
+You can now pause with friends: the game stops once everybody pauses.
+When somebody wants to pause, the others see it at the top of the screen.
+It goes on after a count of 3, once everybody has resumed.

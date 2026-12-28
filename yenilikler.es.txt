@@ -1,6 +1,4 @@
-# 1.8.6
-Nuevas imágenes de tienda y cartas; el subfusil tiene un diseño nuevo.
-Algunos nombres y notas ahora dicen exactamente lo que hacen.
-Tu progreso queda a salvo aunque el juego se corte al guardar.
-Mientras esperas a tus amigos puedes empezar sin ellos o salir de la sala.
-El launcher abre más rápido y descansa al minimizarlo.
+# 1.8.7
+Ya puedes pausar con amigos: el juego se detiene cuando todos pausan.
+Si alguien quiere pausar, los demás lo ven en la parte superior.
+Sigue tras contar 3 segundos, cuando todos continúan.
