@@ -72,7 +72,7 @@ Patronlar Türkçe konuşur, altyazı seçtiğin dilde çıkar.
 - **Bölümler:** beş dalga, sonunda patron. Her bölümde bölge değişir, zorluk artar. Silahın, eşyaların ve hurdan seninle gelir, yetenekler yeniden seçilir. Ölürsen o bölümün başından sürdürürsün.
 - **Uçsuz:** kenarı olmayan Otopark'ta sabahsız bir gece.
 - **Gecenin Emri:** her gün herkese aynı, değişen kurallar.
-- **Online, beş kişiye kadar:** arkadaşlarını listeden davet et ya da altı harfli oda kodunu söyle. Hurda, deneyim ve bonuslar herkese eşit. Ekrandan çıkan arkadaşının yönü ve uzaklığı kenarda görünür. Düşeni arkadaşı kaldırır. Herkesin sürümü aynı olmalı.
+- **Online, beş kişiye kadar:** arkadaşlarını listeden davet et ya da altı harfli oda kodunu söyle. Hurda, deneyim ve bonuslar herkese eşit. Ekrandan çıkan arkadaşının yönü ve uzaklığı kenarda görünür. Düşeni arkadaşı kaldırır. Herkesin sürümü aynı olmalı. Acil bir işin çıkarsa duraklat: herkes duraklatınca oyun durur.
 - Üç zorluk: Kolay, Normal, Kâbus.
 
 ### Arkadaş listesi
