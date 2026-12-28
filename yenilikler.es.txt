@@ -1,4 +1,4 @@
-# 1.8.4
-Corregida la lentitud al caminar en el móvil: se prepara durante la carga.
-El primer inicio de un mapa puede tardar hasta 25 s en el móvil; luego menos.
-También se corrigió la lentitud al llegar la niebla.
+# 1.8.5
+El Ninja ahora se desbloquea: termina 3 oleadas sin heridas en una partida.
+La Contrabandista también: gasta 3000 de chatarra en la tienda en total.
+Quien ya haya jugado conserva a los dos.

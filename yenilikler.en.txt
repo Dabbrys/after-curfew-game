@@ -1,4 +1,4 @@
-# 1.8.4
-Fixed the slowdown while walking on phones: it is now prepared while loading.
-A map's first start on a phone may take up to 25 seconds; later ones are shorter.
-The slowdown when fog rolls in is fixed as well.
+# 1.8.5
+The Ninja is now unlocked by playing: finish 3 waves unhurt in one run.
+So is the Smuggler: spend 3000 scrap in the shop in all.
+Whoever has played before keeps both.
