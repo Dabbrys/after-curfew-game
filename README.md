@@ -39,7 +39,7 @@ Program imzalı değil. Windows uyarırsa: **Ek bilgi**, sonra **Yine de çalı�
 | İtfaiyeci | Balta | **Kapı Kıran:** öne atılır, savurur |
 | Bordo Bereli | Nişancı Tüfeği | **Tek Nefes:** sonraki 3 vuruş kesin kritik |
 | Mühendis | Pompalı | **Seyyar Taret:** önüne 50 mermilik taret kurar |
-| Ninja | Fırlatma Yıldızı | **Yıldız Fırtınası:** dönerek dört bir yana 15 yıldız savurur, 3 kat hasar |
+| Ninja | Ninja Yıldızı | **Yıldız Fırtınası:** dönerek dört bir yana 15 yıldız savurur, 3 kat hasar |
 | Kaçakçı | Pala | **Sis Perdesi:** 3 saniye duran sis bırakır, içindekiler seni bulamaz. Karaborsada ucuza alır |
 
 Son üçü oynadıkça açılır: Mühendis on dalgayı bitirince, Ninja bir koşuda 3 dalgayı yara almadan bitirince, Kaçakçı dükkânda toplam 3000 hurda harcayınca.
