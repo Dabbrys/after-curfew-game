@@ -11,7 +11,7 @@ Yukarıdan bakılan 3D zombi oyunu. Kısa dalgalar, arada karaborsa. Tek başın
 | | |
 |---|---|
 | Sistem | Windows 10 / 11, 64 bit; Android (Vulkan, 64 bit) |
-| Ekran kartı | Vulkan destekli |
+| Ekran kartı | Vulkan destekli. İşlemcinin kendi görüntü birimi de olur: oyun o zaman Hafif çizimle açılır |
 | Dil | Türkçe, English, Español, 中文, हिन्दी, العربية |
 | Ücret | Ücretsiz |
 
