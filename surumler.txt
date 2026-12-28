@@ -1,3 +1,10 @@
+# 1.8.6
+Dükkân ve yetenek resimleri yenilendi; hafif makineli yeniden tasarlandı.
+Bazı adlar ve açıklamalar, yaptıkları işi doğru anlatıyor.
+Oyunu kapatırken kesinti olsa bile kayıtların bozulmaz.
+Arkadaş beklerken istersen beklemeden başlayabilir veya odadan çıkabilirsin.
+Launcher daha hızlı açılır, simge durumundayken bilgisayarı yormaz.
+
 # 1.8.5
 Ninja artık sonradan açılıyor: bir koşuda 3 dalgayı yara almadan bitir.
 Kaçakçı da sonradan açılıyor: dükkânda toplam 3000 hurda harca.

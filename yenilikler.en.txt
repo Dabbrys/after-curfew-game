@@ -1,4 +1,6 @@
-# 1.8.5
-The Ninja is now unlocked by playing: finish 3 waves unhurt in one run.
-So is the Smuggler: spend 3000 scrap in the shop in all.
-Whoever has played before keeps both.
+# 1.8.6
+New shop and card pictures; the submachine gun has been redesigned.
+Some names and notes now say exactly what the thing does.
+Your progress stays safe even if the game is cut off while saving.
+While waiting for friends you can start without them or leave the room.
+The launcher opens faster and rests while minimised.

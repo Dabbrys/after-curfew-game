@@ -8,7 +8,6 @@
 | Tabanca (Service Pistol) | [Poly Haven](https://polyhaven.com/a/service_pistol) | Mateusz Sadek | CC0 |
 | Tüfek (AKM) | [OpenGameArt](https://opengameart.org/content/akm) | LonesomeDucky | CC0 |
 | Pompalı (Mossberg 500) | [3D Model Haven](https://archive.org/details/gun_models.7z) | Rajil Jose Macatangay | CC0 |
-| Hafif makineli (Kriss Vector) | [3D Model Haven](https://archive.org/details/gun_models.7z) | Rajil Jose Macatangay | CC0 |
 | Nişancı tüfeği (Bolt Action Rifle 7.62) | [Poly Haven](https://polyhaven.com/a/bolt_action_rifle_7_62) | Mateusz Sadek | CC0 |
 | Balta (Wooden Axe 02) | [Poly Haven](https://polyhaven.com/a/wooden_axe_02) | Poly Haven | CC0 |
 | El bombası, pala, balyoz, çalar saat, fener, cephane kutusu, bahçe cücesi ve öteki eşya | [Poly Haven](https://polyhaven.com) | Poly Haven | CC0 |
@@ -23,7 +22,12 @@
 | Patlama, alev, köpek, kırılma, atölye sesleri | OpenGameArt: Sci-Fi Sounds ([Kenney](https://kenney.nl)), 75 CC0 breaking / falling / hit sfx, 68 Workshop Sounds, köpek sesleri; karışımlar ve tren, korna, kalp atışı bizim | Kenney, rubberduck, OpenGameArt katkıcıları | CC0 |
 | Müzik: Post Apocalyptic Wastelands | OpenGameArt | Juhani Junkala (SubspaceAudio) | CC0 |
 | Arayüz sesleri | OpenGameArt | Kenney | CC0 |
+| Hafif makineli, kart ve eşya resimlerinin çoğu, tabelalar, etiketler, şarjör, taret, tuzaklar, yıldızlar, efektler | `tools/` altındaki betikler | After Curfew | bizim |
 | Motor | [Godot 4.7.2](https://godotengine.org/license) | Godot katkıcıları | MIT |
+
+## Godot Engine: MIT License
+
+Copyright (c) 2014-present Godot Engine contributors. Copyright (c) 2007-2014 Juan Linietsky, Ariel Manzur. Koşulları aşağıdaki MIT metniyle aynıdır. Motorun kullandığı öteki kitaplıkların listesi ve lisansları: https://godotengine.org/license ve https://github.com/godotengine/godot/blob/4.7.2-stable/COPYRIGHT.txt
 
 ## Microsoft Rocketbox: MIT License
 

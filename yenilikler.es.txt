@@ -1,4 +1,6 @@
-# 1.8.5
-El Ninja ahora se desbloquea: termina 3 oleadas sin heridas en una partida.
-La Contrabandista también: gasta 3000 de chatarra en la tienda en total.
-Quien ya haya jugado conserva a los dos.
+# 1.8.6
+Nuevas imágenes de tienda y cartas; el subfusil tiene un diseño nuevo.
+Algunos nombres y notas ahora dicen exactamente lo que hacen.
+Tu progreso queda a salvo aunque el juego se corte al guardar.
+Mientras esperas a tus amigos puedes empezar sin ellos o salir de la sala.
+El launcher abre más rápido y descansa al minimizarlo.
