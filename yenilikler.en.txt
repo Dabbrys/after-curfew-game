@@ -1,6 +1,6 @@
-# 1.8.9
-Your soldier and zombies in dark clothes are easier to see in the dark.
-Petrol Station and Metro look richer: rusty posts, tin lamps, pipes behind the wall.
-At the Harbour blood looks red; snowflakes and melted snow are new.
-Acid pools are wet and bubbling. The Large Magazine shows on your gun.
-The wave title is smaller and no longer covers the fight.
+# 1.9.0
+New Year is here: coloured lights, decorated trees, presents and snow.
+Some zombies never left that party. They still wear the cap.
+Fireworks far away, and the supply crate has a ribbon.
+The decorations go by themselves after 7 January.
+Don't want them? Settings > Game > New Year decorations.

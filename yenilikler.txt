@@ -1,6 +1,6 @@
-# 1.8.9
-Asker ve koyu giysili zombiler karanlıkta artık daha iyi seçiliyor.
-Benzinlik ve Metro daha canlı: paslı direkler, sac lambalar, duvar ardında borular.
-Limanda kan kırmızı görünüyor, kar taneleri ve erimiş kar yenilendi.
-Asit birikintisi ıslak ve kabarcıklı. Geniş Şarjör silahta görünüyor.
-Dalga yazısı küçüldü, dövüşü kapatmıyor.
+# 1.9.0
+Yılbaşı geldi: renkli ışıklar, süslü çamlar, hediyeler ve kar.
+Bazı zombiler o partiden hiç çıkamamış, şapkaları hâlâ başında.
+Uzakta havai fişek var. Yardım paketi de kurdeleli.
+Süsler 7 Ocak'tan sonra kendiliğinden kalkar.
+İstemezsen Ayarlar > Oyun > Yılbaşı süsleri'nden kapat.
