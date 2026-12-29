@@ -1,3 +1,10 @@
+# 1.8.9
+Asker ve koyu giysili zombiler karanlıkta artık daha iyi seçiliyor.
+Benzinlik ve Metro daha canlı: paslı direkler, sac lambalar, duvar ardında borular.
+Limanda kan kırmızı görünüyor, kar taneleri ve erimiş kar yenilendi.
+Asit birikintisi ıslak ve kabarcıklı. Geniş Şarjör silahta görünüyor.
+Dalga yazısı küçüldü, dövüşü kapatmıyor.
+
 # 1.8.8
 Zayıf ve ekran kartsız bilgisayarlar için Hafif çizim: FPS birkaç kat artar.
 Oyun böyle bir bilgisayarı kendisi tanır ve Hafif çizimle açılır.

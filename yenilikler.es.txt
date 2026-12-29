@@ -1,5 +1,6 @@
-# 1.8.8
-Dibujado ligero para PC débiles o sin tarjeta gráfica: varias veces más FPS.
-El juego reconoce esos equipos y arranca así por sí solo.
-En modo ligero, la resolución baja sola cuando caen los FPS.
-Cámbialo en Ajustes > Dibujado. En tarjetas potentes nada cambia.
+# 1.8.9
+Tu soldado y los zombis de ropa oscura se ven mejor en la oscuridad.
+Gasolinera y Metro más vivos: postes oxidados, lámparas de chapa y tuberías.
+En el Puerto la sangre se ve roja; copos y nieve derretida nuevos.
+El ácido se ve húmedo y con burbujas. El cargador grande se ve en el arma.
+El título de la oleada es más pequeño y ya no tapa el combate.

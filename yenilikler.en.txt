@@ -1,5 +1,6 @@
-# 1.8.8
-Light rendering for weak PCs and PCs without a graphics card: several times the FPS.
-The game recognises such a computer by itself and starts that way.
-With light rendering the resolution drops by itself when FPS falls.
-Change it under Settings > Rendering. Nothing changes on strong cards.
+# 1.8.9
+Your soldier and zombies in dark clothes are easier to see in the dark.
+Petrol Station and Metro look richer: rusty posts, tin lamps, pipes behind the wall.
+At the Harbour blood looks red; snowflakes and melted snow are new.
+Acid pools are wet and bubbling. The Large Magazine shows on your gun.
+The wave title is smaller and no longer covers the fight.
