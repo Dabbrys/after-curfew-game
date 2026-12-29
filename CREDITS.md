@@ -18,7 +18,7 @@
 | Zombi ve insan sesleri | [OpenGameArt](https://opengameart.org) | Darsycho, Vinrax, thebardofblasphemy | CC0 |
 | Yağmur, gök gürültüsü | OpenGameArt | Kresiek The Furry, WuxiaScrub | CC0 |
 | Darbe, kemik, balçık, çığlık, metal sesleri | OpenGameArt ([Fleshy Bone Break](https://opengameart.org/content/fleshy-bone-breaksnap-sfx), [Evil Screech](https://opengameart.org/content/evil-screech-1), [Female Scream](https://opengameart.org/content/female-scream-1), [Impact](https://opengameart.org/content/10-impactshield-blocks), [Slime](https://opengameart.org/content/10-slimewater-monsterwater), [Metal and Wood](https://opengameart.org/content/100-cc0-metal-and-wood-sfx)); karışımlar bizim | Zane Little Music, Nocturnal_Vanguard, StarNinjas, rubberduck | CC0 |
-| Patron sesleri | [Piper](https://github.com/rhasspy/piper) Türkçe sesi Fahrettin ile üretildi, işleme bizim. Ses kayıtları: [NabuCasa voice-datasets](https://github.com/NabuCasa/voice-datasets) | Fahrettin | CC0 kayıtlar |
+| Patron sesleri | elevenlabs.io: [ElevenLabs](https://elevenlabs.io) ile üretildi, canavar sesi işlemesi bizim | ElevenLabs | Ücretsiz plan: ticari olmayan kullanım, kaynak gösterilir. Oyun para kazanacaksa sesler ücretli planla yeniden üretilir (`tools/boss_takes.json`) |
 | Patlama, alev, köpek, kırılma, atölye sesleri | OpenGameArt: Sci-Fi Sounds ([Kenney](https://kenney.nl)), 75 CC0 breaking / falling / hit sfx, 68 Workshop Sounds, köpek sesleri; karışımlar ve tren, korna, kalp atışı bizim | Kenney, rubberduck, OpenGameArt katkıcıları | CC0 |
 | Müzik: Post Apocalyptic Wastelands | OpenGameArt | Juhani Junkala (SubspaceAudio) | CC0 |
 | Arayüz sesleri | OpenGameArt | Kenney | CC0 |

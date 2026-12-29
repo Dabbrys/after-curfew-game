@@ -1,6 +1,6 @@
-# 1.9.0
-New Year is here: coloured lights, decorated trees, presents and snow.
-Some zombies never left that party. They still wear the cap.
-Fireworks far away, and the supply crate has a ribbon.
-The decorations go by themselves after 7 January.
-Don't want them? Settings > Game > New Year decorations.
+# 1.9.1
+New boss voices: deeper, growling, more frightening. Voices: elevenlabs.io
+Online: a friend no longer shows the wrong weapon after the map changes.
+Their outfit stays as they chose it, too.
+Everyone who plays together needs this update.
+In the lobby, axes and guns no longer swing by themselves.

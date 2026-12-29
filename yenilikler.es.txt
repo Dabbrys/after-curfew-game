@@ -1,6 +1,6 @@
-# 1.9.0
-Llegó el Año Nuevo: luces de colores, abetos, regalos y nieve.
-Algunos zombis nunca salieron de esa fiesta. Aún llevan el gorro.
-Fuegos artificiales a lo lejos, y la caja de ayuda lleva un lazo.
-Los adornos se van solos después del 7 de enero.
-¿No los quieres? Ajustes > Juego > Adornos de Año Nuevo.
+# 1.9.1
+Nuevas voces de los jefes: graves, roncas y temibles. Voces: elevenlabs.io
+En línea: tu amigo ya no aparece con otra arma al cambiar de mapa.
+Su ropa también se queda como la eligió.
+Todos los que juegan juntos necesitan esta actualización.
+En la sala, las hachas y armas ya no se mueven solas.

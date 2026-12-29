@@ -1,6 +1,6 @@
-# 1.9.0
-Yılbaşı geldi: renkli ışıklar, süslü çamlar, hediyeler ve kar.
-Bazı zombiler o partiden hiç çıkamamış, şapkaları hâlâ başında.
-Uzakta havai fişek var. Yardım paketi de kurdeleli.
-Süsler 7 Ocak'tan sonra kendiliğinden kalkar.
-İstemezsen Ayarlar > Oyun > Yılbaşı süsleri'nden kapat.
+# 1.9.1
+Patron sesleri yenilendi: kalın, hırıltılı, daha korkutucu. Sesler: elevenlabs.io
+Çevrimiçi: harita değişince arkadaşın artık yanlış silahla görünmüyor.
+Kıyafeti de standarda dönmüyor, kendi seçtiği gibi kalıyor.
+Düzelmesi için birlikte oynayan herkes güncellemeli.
+Lobide beklerken balta ve silahlar artık kendi kendine sallanmıyor.
