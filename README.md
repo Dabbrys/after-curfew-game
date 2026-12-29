@@ -1,4 +1,4 @@
-# After Curfew
+# After Curfew (patron sesleri: elevenlabs.io)
 
 Sokağa çıkma yasağı başladı. Dışarıda kalan sensin.
 
