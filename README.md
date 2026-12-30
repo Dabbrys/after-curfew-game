@@ -17,7 +17,7 @@ Yukarıdan bakılan 3D zombi oyunu. Kısa dalgalar, arada karaborsa. Tek başın
 
 ### Android
 
-**[AfterCurfew.apk](https://github.com/Dabbrys/after-curfew-game/raw/main/AfterCurfew.apk)** dosyasını telefonuna indir ve aç. Telefon "bilinmeyen kaynak" izni isterse ver. Uygulama küçüktür (30 MB); oyunu (yaklaşık 310 MB) ilk açılışta kendisi indirir, sonraki sürümleri de. Vulkan destekli, 64 bit bir telefon ister. Bilgisayardaki arkadaşlarınla aynı odada oynarsın; ikinizin sürümü aynı olmalı.
+**[AfterCurfew.apk](https://github.com/Dabbrys/after-curfew-game/raw/main/AfterCurfew.apk)** dosyasını telefonuna indir ve aç. Telefon "bilinmeyen kaynak" izni isterse ver. Uygulama küçüktür (30 MB); oyunu (yaklaşık 340 MB) ilk açılışta kendisi indirir, sonraki sürümleri de. Vulkan destekli, 64 bit bir telefon ister. Bilgisayardaki arkadaşlarınla aynı odada oynarsın; ikinizin sürümü aynı olmalı.
 
 ### Windows uyarısı
 
@@ -54,13 +54,17 @@ Her askerin dört kıyafeti var; üçü oynadıkça açılır.
 | Liman | Kar, konteyner koridorları, gözcü ışığı | Zokacı ya da Kasap |
 | Metro | Dar peron. Tren hâlâ çalışıyor | Makinist |
 | Benzinlik | Açık alan, altı pompa, bir kıvılcım | Albay ya da Kasap |
+| Pazar | Dar aralar, çizgili brandalar. Patlama tezgâhı yıkar, altındakiler sersemler | Kasap ya da Albay |
+| Köprü | İki yanı deniz. Zombiler korkuluktan tırmanır | Zokacı ya da Albay |
+| Hastane | Karantina çadırları. Vurulan ambulansın sireni hepsini oraya çeker | Albay ya da Kasap |
+| Lunapark | Atlıkarınca kendi kendine döner, yanında duranı savurur | Kasap ya da Zokacı |
 | Otopark | Ucu yok: hangi yöne yürürsen yürü sürer. Yalnız Uçsuz modunda | Albay, Kasap ya da Zokacı |
 
 Patronlar Türkçe konuşur, altyazı seçtiğin dilde çıkar.
 
 ### Rakamlarla
 
-- 7 asker, 9 silah, 5 bölge, 4 patron
+- 7 asker, 9 silah, 9 bölge, 4 patron
 - 54 yetenek, dört nadirlik: Sıradan, Nadir, Epik, Efsane
 - 37 teçhizat, 4 silah parçası, 6 lanetli mal, 10 cephane ve kurulan eşya
 - 10 çeşit zombi, 18 başarım
