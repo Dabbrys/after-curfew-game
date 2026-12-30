@@ -12,6 +12,8 @@
 | Balta (Wooden Axe 02) | [Poly Haven](https://polyhaven.com/a/wooden_axe_02) | Poly Haven | CC0 |
 | El bombası, pala, balyoz, çalar saat, fener, cephane kutusu, bahçe cücesi ve öteki eşya | [Poly Haven](https://polyhaven.com) | Poly Haven | CC0 |
 | Harita eşyası, dokular | [Poly Haven](https://polyhaven.com), [ayna](https://github.com/zuujis-cc0) | Poly Haven | CC0 |
+| Meyve, kasa, el arabası, sandalye, masa, lamba, yazar kasa, ördek, top, ilk yardım kutusu, atlıkarıncanın atı (Horse Statue 01) | [Poly Haven](https://polyhaven.com), [ayna](https://github.com/zuujis-cc0) | Poly Haven | CC0 |
+| Otobüs, ambulans, çarpışan araba, tezgâh, branda, çadır, sedye, atlıkarınca, dönme dolap, köprü korkuluğu, siren ve atlıkarınca ezgisi | Kendi yapımımız (`tools/make_cars.py`, `tools/make_grounds.py`, `tools/make_ground_sounds.py`) | | |
 | Tabela yazı tipleri (Oswald, Permanent Marker) | [Fontsource](https://fontsource.org) | Vernon Adams ve katkıcılar; Font Diner | OFL 1.1; Apache 2.0 |
 | Noto Sans SC, Devanagari, Arabic (Çince, Hintçe, Arapça harfler; kesilmiş) | [Google Fonts](https://github.com/google/fonts) | The Noto Project Authors | OFL 1.1 |
 | Silah sesleri | [Freesound](https://freesound.org), mini-cry deposundan | ninebilly, michorvath, lensflare8642, hyperix6, SuperPhat, jackthemurray | CC0 |

@@ -1,6 +1,6 @@
-# 1.9.1
-Patron sesleri yenilendi: kalın, hırıltılı, daha korkutucu. Sesler: elevenlabs.io
-Çevrimiçi: harita değişince arkadaşın artık yanlış silahla görünmüyor.
-Kıyafeti de standarda dönmüyor, kendi seçtiği gibi kalıyor.
-Düzelmesi için birlikte oynayan herkes güncellemeli.
-Lobide beklerken balta ve silahlar artık kendi kendine sallanmıyor.
+# 1.10.0
+Dört yeni harita: Pazar, Köprü, Hastane, Lunapark. Seçim ekranında oka bas.
+Pazarda patlama tezgâhı yıkar, altındaki zombiler sersemler.
+Köprüde zombiler korkuluktan tırmanır. Hastanede vurulan ambulansın sireni onları çeker.
+Lunaparkta atlıkarınca dönünce yanında duranı savurur; sen de uzak dur.
+İlk dokuz bölüm ve eski haritaların zorluğu aynı kaldı.

@@ -1,6 +1,6 @@
-# 1.9.1
-New boss voices: deeper, growling, more frightening. Voices: elevenlabs.io
-Online: a friend no longer shows the wrong weapon after the map changes.
-Their outfit stays as they chose it, too.
-Everyone who plays together needs this update.
-In the lobby, axes and guns no longer swing by themselves.
+# 1.10.0
+Four new maps: Market, Bridge, Hospital, Fairground. Press the arrow when choosing.
+At the market a blast brings a stall down and dazes the zombies under it.
+On the bridge they climb the railing. A shot ambulance's siren draws them in.
+The carousel at the fairground flings away whoever stands beside it, you too.
+The first nine chapters and the old maps are as hard as before.
