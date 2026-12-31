@@ -65,7 +65,7 @@ Patronlar Türkçe konuşur, altyazı seçtiğin dilde çıkar.
 
 ### Rakamlarla
 
-- 7 asker, 9 silah, 9 bölge, 4 patron
+- 7 asker, 9 silah, 10 bölge, 4 patron
 - 54 yetenek, dört nadirlik: Sıradan, Nadir, Epik, Efsane
 - 37 teçhizat, 4 silah parçası, 6 lanetli mal, 10 cephane ve kurulan eşya
 - 10 çeşit zombi, 18 başarım
@@ -73,12 +73,12 @@ Patronlar Türkçe konuşur, altyazı seçtiğin dilde çıkar.
 ### Modlar
 
 - **On Dalga:** sonunda patron var.
-- **Sonsuz:** sabah yok. Her gece başka bir bela: koşu gecesi, kuşatma, asit gecesi, elektrik kesintisi ve fazlası.
-- **Bölümler:** beş dalga, sonunda patron. Her bölümde bölge değişir, zorluk artar. Silahın, eşyaların ve hurdan seninle gelir, yetenekler yeniden seçilir. Ölürsen o bölümün başından sürdürürsün.
+- **Sonsuz:** sabah yok. Sekiz bölgeyi sırayla gezer. Her gece başka bir bela: koşu gecesi, kuşatma, asit gecesi, elektrik kesintisi ve fazlası.
+- **Bölümler:** beş dalga, sonunda patron. 10 ile 13 arası (Pazar, Köprü, Hastane, Lunapark) baştan açık. Her bölümde bölge değişir, zorluk artar. Silahın, eşyaların ve hurdan seninle gelir, yetenekler yeniden seçilir. Ölürsen o bölümün başından sürdürürsün.
 - **Uçsuz:** kenarı olmayan Otopark'ta ya da Mezarlık'ta sabahsız bir gece.
 - **Gecenin Emri:** her gün herkese aynı, değişen kurallar.
 - **Yılbaşı:** 20 Aralık ile 7 Ocak arasında sokaklarda ışıklar, çamlar ve kar. Süsler sonra kendiliğinden kalkar.
-- **Online, beş kişiye kadar:** arkadaşlarını listeden davet et ya da altı harfli oda kodunu söyle. Hurda, deneyim ve bonuslar herkese eşit. Ekrandan çıkan arkadaşının yönü ve uzaklığı kenarda görünür. Düşeni arkadaşı kaldırır. Herkesin sürümü aynı olmalı. Acil bir işin çıkarsa duraklat: herkes duraklatınca oyun durur.
+- **Online, beş kişiye kadar:** arkadaşlarını listeden davet et ya da altı harfli oda kodunu söyle. Hurda, deneyim ve bonuslar herkese eşit. Ekrandan çıkan arkadaşının yönü ve uzaklığı kenarda görünür. Düşeni arkadaşı kaldırır. Lobide ve oyunda yazışabilirsiniz; istersen **Ayarlar, Ses** kısmından kapat. Herkesin sürümü aynı olmalı. Acil bir işin çıkarsa duraklat: herkes duraklatınca oyun durur.
 - Üç zorluk: Kolay, Normal, Kâbus.
 
 ### Arkadaş listesi
@@ -101,6 +101,7 @@ Takma adın oyunda başının üstünde yazar; ne zaman görüneceğini **Ayarla
 | Cepteki eşya | Q ve E | LB ve X |
 | Karaborsada ürün kilitle | L ya da kilide tıkla | X |
 | Daveti kabul et / geri çevir | J / N | Y / X |
+| Arkadaşlarına yaz | T ya da Enter | Select |
 | Durdur | Esc ya da P | Start |
 | FPS göster / tam ekran | F3 / F11 | |
 
