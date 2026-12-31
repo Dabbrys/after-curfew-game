@@ -1,6 +1,6 @@
-# 1.10.1
-You no longer get caught at the hospital door or on small things, on any map.
-Online cheat protection. It throws nobody out; honest players notice nothing.
-On the bridge the dead grip the railing and truly climb it, with a proper sound.
-No more sudden loud sound at the start; the taskbar shows our own logo.
+# 1.11.0
+A new place for Boundless: the Graveyard. The dead come up out of the graves.
+On the choice screen press Boundless, then pick the Car Park or the Graveyard.
+Playing together, the dead now lag less behind on everybody's screen.
+On a weak connection you and your friend see much more nearly the same thing.
 Everyone who plays together needs this update.

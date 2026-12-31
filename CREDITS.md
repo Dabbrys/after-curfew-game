@@ -23,6 +23,7 @@
 | Patron sesleri | elevenlabs.io: [ElevenLabs](https://elevenlabs.io) ile üretildi, canavar sesi işlemesi bizim | ElevenLabs | Ücretsiz plan: ticari olmayan kullanım, kaynak gösterilir. Oyun para kazanacaksa sesler ücretli planla yeniden üretilir (`tools/boss_takes.json`) |
 | Patlama, alev, köpek, kırılma, atölye sesleri | OpenGameArt: Sci-Fi Sounds ([Kenney](https://kenney.nl)), 75 CC0 breaking / falling / hit sfx, 68 Workshop Sounds, köpek sesleri; karışımlar ve tren, korna, kalp atışı bizim | Kenney, rubberduck, OpenGameArt katkıcıları | CC0 |
 | Korkuluktan tırmanma | OpenGameArt: 50 RPG Sound Effects, [Metal and Wood](https://opengameart.org/content/100-cc0-metal-and-wood-sfx); karışım bizim (`tools/make_climbs.py`) | Kenney, rubberduck | CC0 |
+| Mezardan çıkma | OpenGameArt: 25 CC0 Mud SFX, 100 CC0 SFX 2, Fantasy Weapons and Apparel SFX Library; karışım bizim (`tools/make_climbs.py`) | rubberduck, Jan Schupke | CC0 |
 | Müzik: Post Apocalyptic Wastelands | OpenGameArt | Juhani Junkala (SubspaceAudio) | CC0 |
 | Arayüz sesleri | OpenGameArt | Kenney | CC0 |
 | Hafif makineli, kart ve eşya resimlerinin çoğu, tabelalar, etiketler, şarjör, taret, tuzaklar, yıldızlar, efektler | `tools/` altındaki betikler | After Curfew | bizim |

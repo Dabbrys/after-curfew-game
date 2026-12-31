@@ -1,6 +1,6 @@
-# 1.10.1
-Ya no te quedas atascado en la puerta del hospital ni en objetos pequeños.
-Protección contra trampas en línea. No expulsa a nadie que juegue limpio.
-En el puente los zombis se agarran a la barandilla y trepan de verdad.
-Ya no hay un ruido fuerte al abrir; la barra de tareas muestra nuestro logotipo.
+# 1.11.0
+Nuevo lugar en Sin límites: el Cementerio. Los muertos salen de las tumbas.
+Al elegir, pulsa Sin límites y luego Aparcamiento o Cementerio.
+Al jugar juntos, los zombis van menos retrasados en la pantalla de todos.
+Con mala conexión, tú y tu amigo veis casi lo mismo.
 Todos los que juegan juntos necesitan esta actualización.

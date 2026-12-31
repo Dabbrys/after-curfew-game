@@ -1,6 +1,6 @@
-# 1.10.1
-Hastane girişinde ve küçük eşyalarda takılıp kalma giderildi, bütün haritalarda.
-Çevrimiçi hile koruması geldi. Kimseyi atmaz; dürüst oynayan fark etmez.
-Köprüde zombiler korkuluğa tutunup gerçekten tırmanıyor; tuhaf sesleri de değişti.
-Açılıştaki ani yüksek ses gitti; görev çubuğunda artık kendi logomuz var.
+# 1.11.0
+Uçsuz'a yeni yer: Mezarlık. Zombiler mezarlardan, önce elleriyle çıkıyor.
+Seçim ekranında Uçsuz'a bas, sonra Otopark'ı ya da Mezarlık'ı seç.
+Birlikte oynarken zombiler artık herkesin ekranında daha az geriden geliyor.
+Zayıf internette arkadaşınla gördükleriniz birbirine daha yakın.
 Birlikte oynayan herkes güncellemeli.
