@@ -1,6 +1,6 @@
-# 1.10.0
-Four new maps: Market, Bridge, Hospital, Fairground. Press the arrow when choosing.
-At the market a blast brings a stall down and dazes the zombies under it.
-On the bridge they climb the railing. A shot ambulance's siren draws them in.
-The carousel at the fairground flings away whoever stands beside it, you too.
-The first nine chapters and the old maps are as hard as before.
+# 1.10.1
+You no longer get caught at the hospital door or on small things, on any map.
+Online cheat protection. It throws nobody out; honest players notice nothing.
+On the bridge the dead grip the railing and truly climb it, with a proper sound.
+No more sudden loud sound at the start; the taskbar shows our own logo.
+Everyone who plays together needs this update.

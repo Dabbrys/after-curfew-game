@@ -1,6 +1,6 @@
-# 1.10.0
-Cuatro mapas nuevos: Mercado, Puente, Hospital y Feria. Pulsa la flecha al elegir.
-En el mercado, una explosión tumba el puesto y aturde a los zombis de debajo.
-En el puente trepan la barandilla. La sirena de la ambulancia herida los atrae.
-En la feria, el tiovivo lanza lejos a quien esté al lado, también a ti.
-Los nueve primeros capítulos y los mapas antiguos son igual de difíciles.
+# 1.10.1
+Ya no te quedas atascado en la puerta del hospital ni en objetos pequeños.
+Protección contra trampas en línea. No expulsa a nadie que juegue limpio.
+En el puente los zombis se agarran a la barandilla y trepan de verdad.
+Ya no hay un ruido fuerte al abrir; la barra de tareas muestra nuestro logotipo.
+Todos los que juegan juntos necesitan esta actualización.

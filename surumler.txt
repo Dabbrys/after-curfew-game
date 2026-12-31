@@ -1,3 +1,10 @@
+# 1.10.1
+Hastane girişinde ve küçük eşyalarda takılıp kalma giderildi, bütün haritalarda.
+Çevrimiçi hile koruması geldi. Kimseyi atmaz; dürüst oynayan fark etmez.
+Köprüde zombiler korkuluğa tutunup gerçekten tırmanıyor; tuhaf sesleri de değişti.
+Açılıştaki ani yüksek ses gitti; görev çubuğunda artık kendi logomuz var.
+Birlikte oynayan herkes güncellemeli.
+
 # 1.10.0
 Dört yeni harita: Pazar, Köprü, Hastane, Lunapark. Seçim ekranında oka bas.
 Pazarda patlama tezgâhı yıkar, altındaki zombiler sersemler.
