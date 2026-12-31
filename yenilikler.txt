@@ -1,6 +1,6 @@
-# 1.11.0
-Uçsuz'a yeni yer: Mezarlık. Zombiler mezarlardan, önce elleriyle çıkıyor.
-Seçim ekranında Uçsuz'a bas, sonra Otopark'ı ya da Mezarlık'ı seç.
-Birlikte oynarken zombiler artık herkesin ekranında daha az geriden geliyor.
-Zayıf internette arkadaşınla gördükleriniz birbirine daha yakın.
-Birlikte oynayan herkes güncellemeli.
+# 1.12.0
+Birlikte oynarken artık yazışabilirsin: lobide Sohbet'e, oyunda T'ye bas.
+Pazar, Köprü, Hastane, Lunapark yeni bölümler oldu: 10 ile 13 arası, hepsi açık.
+Sonsuz artık sekiz bölgeyi de gezer. Yeni yerler ilk dalgalarda gelmeye başlar.
+Asılı ışıklar gerçekten parlıyor. Uzun gecelerde oyun daha az bellek kullanır.
+Telefonda ve öteki dillerde taşan yazılar düzeldi. Birlikte oynayan herkes güncellemeli.

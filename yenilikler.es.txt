@@ -1,6 +1,6 @@
-# 1.11.0
-Nuevo lugar en Sin límites: el Cementerio. Los muertos salen de las tumbas.
-Al elegir, pulsa Sin límites y luego Aparcamiento o Cementerio.
-Al jugar juntos, los zombis van menos retrasados en la pantalla de todos.
-Con mala conexión, tú y tu amigo veis casi lo mismo.
-Todos los que juegan juntos necesitan esta actualización.
+# 1.12.0
+Al jugar juntos ya podéis escribir: pulsa Chat en la sala o T en la partida.
+Mercado, Puente, Hospital y Feria son capítulos nuevos, del 10 al 13, ya abiertos.
+Sin fin recorre ahora los ocho lugares. Los nuevos llegan desde las primeras oleadas.
+Las luces colgantes brillan de verdad. En noches largas el juego usa menos memoria.
+Corregidos textos que se salían en el móvil. Todos los que juegan juntos lo necesitan.

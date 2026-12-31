@@ -1,6 +1,6 @@
-# 1.11.0
-A new place for Boundless: the Graveyard. The dead come up out of the graves.
-On the choice screen press Boundless, then pick the Car Park or the Graveyard.
-Playing together, the dead now lag less behind on everybody's screen.
-On a weak connection you and your friend see much more nearly the same thing.
-Everyone who plays together needs this update.
+# 1.12.0
+Playing together you can now write: press Chat in the lobby, T in the game.
+Market, Bridge, Hospital and Fairground are new chapters, 10 to 13, all open now.
+Endless now goes through all eight places. New ones turn up from the early waves on.
+Hanging lights really shine. On long nights the game needs less memory.
+Words that ran over on phones are mended. Everyone who plays together needs this.
