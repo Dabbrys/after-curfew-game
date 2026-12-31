@@ -59,6 +59,7 @@ Her askerin dört kıyafeti var; üçü oynadıkça açılır.
 | Hastane | Karantina çadırları. Vurulan ambulansın sireni hepsini oraya çeker | Albay ya da Kasap |
 | Lunapark | Atlıkarınca kendi kendine döner, yanında duranı savurur | Kasap ya da Zokacı |
 | Otopark | Ucu yok: hangi yöne yürürsen yürü sürer. Yalnız Uçsuz modunda | Albay, Kasap ya da Zokacı |
+| Mezarlık | Ucu yok. Zombilerin çoğu mezarlardan çıkar. Yalnız Uçsuz modunda | Albay, Kasap ya da Zokacı |
 
 Patronlar Türkçe konuşur, altyazı seçtiğin dilde çıkar.
 
@@ -74,7 +75,7 @@ Patronlar Türkçe konuşur, altyazı seçtiğin dilde çıkar.
 - **On Dalga:** sonunda patron var.
 - **Sonsuz:** sabah yok. Her gece başka bir bela: koşu gecesi, kuşatma, asit gecesi, elektrik kesintisi ve fazlası.
 - **Bölümler:** beş dalga, sonunda patron. Her bölümde bölge değişir, zorluk artar. Silahın, eşyaların ve hurdan seninle gelir, yetenekler yeniden seçilir. Ölürsen o bölümün başından sürdürürsün.
-- **Uçsuz:** kenarı olmayan Otopark'ta sabahsız bir gece.
+- **Uçsuz:** kenarı olmayan Otopark'ta ya da Mezarlık'ta sabahsız bir gece.
 - **Gecenin Emri:** her gün herkese aynı, değişen kurallar.
 - **Yılbaşı:** 20 Aralık ile 7 Ocak arasında sokaklarda ışıklar, çamlar ve kar. Süsler sonra kendiliğinden kalkar.
 - **Online, beş kişiye kadar:** arkadaşlarını listeden davet et ya da altı harfli oda kodunu söyle. Hurda, deneyim ve bonuslar herkese eşit. Ekrandan çıkan arkadaşının yönü ve uzaklığı kenarda görünür. Düşeni arkadaşı kaldırır. Herkesin sürümü aynı olmalı. Acil bir işin çıkarsa duraklat: herkes duraklatınca oyun durur.
