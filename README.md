@@ -11,13 +11,32 @@ Yukarıdan bakılan 3D zombi oyunu. Kısa dalgalar, arada karaborsa. Tek başın
 | | |
 |---|---|
 | Sistem | Windows 10 / 11, 64 bit; Android (Vulkan, 64 bit) |
-| Ekran kartı | Vulkan destekli. İşlemcinin kendi görüntü birimi de olur: oyun o zaman Hafif çizimle açılır |
 | Dil | Türkçe, English, Español, 中文, हिन्दी, العربية |
 | Ücret | Ücretsiz |
 
+### Sistem gereksinimi
+
+| Windows | En düşük | Önerilen |
+|---|---|---|
+| Hedef | 1080p, düşük kalite | 1080p, yüksek kalite |
+| Sistem | Windows 10, 64 bit | Windows 11, 64 bit |
+| İşlemci | Core i5-6500 / Ryzen 3 1200 | Core i5-10400 / Ryzen 5 3600 |
+| Bellek | 8 GB | 16 GB |
+| Ekran kartı | Vulkan, 2 GB: GTX 1050 / RX 560 | 6 GB: GTX 1660 / RX 5600 XT |
+| Boş disk | 2 GB | 3 GB, SSD |
+
+İşlemci ve kart örnekleri tahmindir. İşlemcinin kendi görüntü birimiyle de açılır: oyun o zaman Hafif çizimi seçer. Işın izleme için RTX 3060 ya da RX 6700 XT önerilir.
+
+| Android | En düşük | Önerilen |
+|---|---|---|
+| Sistem | Android 9, 64 bit, Vulkan | Android 13 ve üstü |
+| İşlemci | Snapdragon 845 sınıfı | Dimensity 7200 Pro sınıfı |
+| Bellek | 4 GB | 8 GB |
+| Boş yer | 1,5 GB | 2 GB |
+
 ### Android
 
-**[AfterCurfew.apk](https://github.com/Dabbrys/after-curfew-game/raw/main/AfterCurfew.apk)** dosyasını telefonuna indir ve aç. Telefon "bilinmeyen kaynak" izni isterse ver. Uygulama küçüktür (30 MB); oyunu (yaklaşık 340 MB) ilk açılışta kendisi indirir, sonraki sürümleri de. Vulkan destekli, 64 bit bir telefon ister. Bilgisayardaki arkadaşlarınla aynı odada oynarsın; ikinizin sürümü aynı olmalı.
+**[AfterCurfew.apk](https://github.com/Dabbrys/after-curfew-game/raw/main/AfterCurfew.apk)** dosyasını telefonuna indir ve aç. Telefon "bilinmeyen kaynak" izni isterse ver. Uygulama küçüktür (30 MB); oyunu (yaklaşık 380 MB) ilk açılışta kendisi indirir, sonraki sürümleri de. Vulkan destekli, 64 bit bir telefon ister. Bilgisayardaki arkadaşlarınla aynı odada oynarsın; ikinizin sürümü aynı olmalı.
 
 ### Windows uyarısı
 
@@ -107,7 +126,7 @@ Takma adın oyunda başının üstünde yazar; ne zaman görüneceğini **Ayarla
 
 ## Görüntü
 
-NVIDIA DLSS ve AMD FSR desteği, ayarlanabilir kalite, nişangâh, arayüz boyu ve kolay seçilen uyarı renkleri. Dil: **Ayarlar, Oyun**. Launcher'ın dili sağ alttaki düğmeden değişir.
+NVIDIA DLSS ve AMD FSR desteği, ayarlanabilir kalite, nişangâh, arayüz boyu. **Ayarlar, Erişilebilirlik:** büyük yazı, büyük altyazı, belirgin uyarılar, azaltılmış parlama ve hareket. Dil: **Ayarlar, Oyun**. Launcher'ın dili sağ alttaki düğmeden değişir.
 
 ## Sık sorulan
 
