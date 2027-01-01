@@ -1,3 +1,10 @@
+# 1.13.0
+25 ses değişti: gök gürültüsü, patlamalar, tren, alev silahı, köpekler ve fazlası.
+Ayarlarda yeni sekme: Erişilebilirlik. Büyük yazı, büyük altyazı, sakin görüntü.
+Duraklatınca yeteneklerine klavye ve oyun koluyla da bakarsın.
+Zayıf internette birlikte oynarken zombilerin vuruşu çok daha az gecikiyor.
+Disk doluyken kayıt bozulabiliyordu, giderildi. Birlikte oynayan herkes güncellemeli.
+
 # 1.12.1
 Masaüstündeki launcher oyunu açarken artık çökmez. Onu bir kez yeniden indir.
 Işın izleme ayarı gerçekten çalışıyor. Önceden açık olsa da etkisi yoktu.

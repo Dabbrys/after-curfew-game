@@ -1,6 +1,6 @@
-# 1.12.1
-A launcher on the desktop no longer crashes as it opens the game. Download it again.
-Ray tracing really works now. Until now the setting did nothing.
-If the game slows down, switch ray tracing off under Settings, Picture.
-With ray tracing on, dogs could make the game stutter. That is mended.
-Everyone who plays together needs this update.
+# 1.13.0
+25 sounds have changed: thunder, blasts, the train, the flamethrower, dogs and more.
+A new tab in Settings: Accessibility. Large text, large subtitles, a calmer picture.
+When you pause you can look through your skills by keyboard and gamepad too.
+Playing together on a weak connection, the blows of the dead are far less late.
+A full disk could damage your saved game. Mended. Everyone who plays together needs this.

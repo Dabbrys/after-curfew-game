@@ -1,6 +1,6 @@
-# 1.12.1
-El launcher del escritorio ya no se cierra al abrir el juego. Descárgalo otra vez.
-El trazado de rayos funciona de verdad. Antes la opción no hacía nada.
-Si bajan los FPS, quítalo en Ajustes, Imagen.
-Con él activado, los perros podían causar tirones. Ya está corregido.
-Todos los que juegan juntos necesitan esta actualización.
+# 1.13.0
+25 sonidos cambiados: truenos, explosiones, el tren, el lanzallamas, los perros y más.
+Nueva pestaña en Ajustes: Accesibilidad. Texto y subtítulos grandes, imagen más tranquila.
+En pausa puedes ver tus habilidades también con el teclado y el mando.
+Con mala conexión, los golpes de los zombis llegan con mucho menos retraso.
+Con el disco lleno se podía dañar la partida. Corregido. Todos los que juegan juntos deben actualizar.
