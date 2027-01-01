@@ -1,6 +1,6 @@
-# 1.12.0
-Birlikte oynarken artık yazışabilirsin: lobide Sohbet'e, oyunda T'ye bas.
-Pazar, Köprü, Hastane, Lunapark yeni bölümler oldu: 10 ile 13 arası, hepsi açık.
-Sonsuz artık sekiz bölgeyi de gezer. Yeni yerler ilk dalgalarda gelmeye başlar.
-Asılı ışıklar gerçekten parlıyor. Uzun gecelerde oyun daha az bellek kullanır.
-Telefonda ve öteki dillerde taşan yazılar düzeldi. Birlikte oynayan herkes güncellemeli.
+# 1.12.1
+Masaüstündeki launcher oyunu açarken artık çökmez. Onu bir kez yeniden indir.
+Işın izleme ayarı gerçekten çalışıyor. Önceden açık olsa da etkisi yoktu.
+FPS düşerse Ayarlar, Görüntü kısmından ışın izlemeyi kapat.
+Işın izleme açıkken köpekler gelince takılma olabiliyordu, giderildi.
+Birlikte oynayan herkes güncellemeli.

@@ -1,6 +1,6 @@
-# 1.12.0
-Al jugar juntos ya podéis escribir: pulsa Chat en la sala o T en la partida.
-Mercado, Puente, Hospital y Feria son capítulos nuevos, del 10 al 13, ya abiertos.
-Sin fin recorre ahora los ocho lugares. Los nuevos llegan desde las primeras oleadas.
-Las luces colgantes brillan de verdad. En noches largas el juego usa menos memoria.
-Corregidos textos que se salían en el móvil. Todos los que juegan juntos lo necesitan.
+# 1.12.1
+El launcher del escritorio ya no se cierra al abrir el juego. Descárgalo otra vez.
+El trazado de rayos funciona de verdad. Antes la opción no hacía nada.
+Si bajan los FPS, quítalo en Ajustes, Imagen.
+Con él activado, los perros podían causar tirones. Ya está corregido.
+Todos los que juegan juntos necesitan esta actualización.
