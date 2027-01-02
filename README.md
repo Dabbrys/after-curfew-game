@@ -61,7 +61,7 @@ Program imzalı değil. Windows uyarırsa: **Ek bilgi**, sonra **Yine de çalı�
 | Ninja | Ninja Yıldızı | **Yıldız Fırtınası:** dönerek dört bir yana 15 yıldız savurur, 3 kat hasar |
 | Kaçakçı | Pala | **Sis Perdesi:** 3 saniye duran sis bırakır, içindekiler seni bulamaz. Karaborsada ucuza alır |
 
-Son üçü oynadıkça açılır: Mühendis on dalgayı bitirince, Ninja bir koşuda 3 dalgayı yara almadan bitirince, Kaçakçı dükkânda toplam 3000 hurda harcayınca.
+Son üçü oynadıkça açılır: Mühendis on dalgayı bitirince, Ninja bir oyunda 3 dalgayı yara almadan bitirince, Kaçakçı karaborsada toplam 3000 hurda harcayınca.
 
 Her askerin dört kıyafeti var; üçü oynadıkça açılır.
 
@@ -87,7 +87,7 @@ Patronlar Türkçe konuşur, altyazı seçtiğin dilde çıkar.
 - 7 asker, 9 silah, 10 bölge, 4 patron
 - 54 yetenek, dört nadirlik: Sıradan, Nadir, Epik, Efsane
 - 37 teçhizat, 4 silah parçası, 6 lanetli mal, 10 cephane ve kurulan eşya
-- 10 çeşit zombi, 18 başarım
+- 10 çeşit zombi, 27 başarım
 
 ### Modlar
 
