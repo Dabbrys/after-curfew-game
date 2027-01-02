@@ -1,12 +1,21 @@
 # After Curfew (patron sesleri: elevenlabs.io)
 
+> ## Yeni adres: https://jourcrew.com/after-curfew
+>
+> Oyun ve güncellemeleri artık buradan geliyor. Kayıtların durur.
+>
+> - **Telefon:** yeni uygulamayı oradan indir, eskisinin üstüne kur.
+> - **Bilgisayar:** oyunu bir kez güncelle, aç ve birkaç dakika açık tut; launcher kendini yeniler. Yenilenmezse launcher'ı oradan indir.
+>
+> **New address: https://jourcrew.com/after-curfew** Phone: get the new app there and install it over the old one. Computer: update the game, open it once and leave it open for a few minutes. Your progress stays.
+
 Sokağa çıkma yasağı başladı. Dışarıda kalan sensin.
 
 Yukarıdan bakılan 3D zombi oyunu. Kısa dalgalar, arada karaborsa. Tek başına ya da **online**, beş kişiye kadar oynanır.
 
 ## İndir
 
-**[AfterCurfew-Launcher.zip](https://github.com/Dabbrys/after-curfew-game/raw/main/AfterCurfew-Launcher.zip)** dosyasını indir, içindekini çıkar, aç, yer seç, **Kur**'a bas. Oyunu ve sonraki güncellemeleri launcher indirir.
+**[AfterCurfew-Launcher.zip](https://jourcrew.com/api/curfew/AfterCurfew-Launcher.zip)** dosyasını indir, içindekini çıkar, aç, yer seç, **Kur**'a bas. Oyunu ve sonraki güncellemeleri launcher indirir.
 
 | | |
 |---|---|
@@ -36,7 +45,7 @@ Yukarıdan bakılan 3D zombi oyunu. Kısa dalgalar, arada karaborsa. Tek başın
 
 ### Android
 
-**[AfterCurfew.apk](https://github.com/Dabbrys/after-curfew-game/raw/main/AfterCurfew.apk)** dosyasını telefonuna indir ve aç. Telefon "bilinmeyen kaynak" izni isterse ver. Uygulama küçüktür (30 MB); oyunu (yaklaşık 380 MB) ilk açılışta kendisi indirir, sonraki sürümleri de. Vulkan destekli, 64 bit bir telefon ister. Bilgisayardaki arkadaşlarınla aynı odada oynarsın; ikinizin sürümü aynı olmalı.
+**[AfterCurfew.apk](https://jourcrew.com/api/curfew/AfterCurfew.apk)** dosyasını telefonuna indir ve aç. Telefon "bilinmeyen kaynak" izni isterse ver. Uygulama küçüktür (30 MB); oyunu (yaklaşık 380 MB) ilk açılışta kendisi indirir, sonraki sürümleri de. Vulkan destekli, 64 bit bir telefon ister. Bilgisayardaki arkadaşlarınla aynı odada oynarsın; ikinizin sürümü aynı olmalı.
 
 ### Windows uyarısı
 
@@ -141,4 +150,4 @@ Kaynak kod burada değil. Buradaki öteki dosyalar launcher'ın indirdiği paket
 - `yenilikler.txt`: güncel sürümün notları (launcher da bunu gösterir)
 - `surumler.txt`: bütün sürümlerin notları
 - `guncelleme.json`: güncel sürüm numarası ve dosyaları
-- `CREDITS.md`: kullanılan eserler ve lisansları
+- `CREDITS.md`: kullanılan eserler ve lisansları (oyunda: **Ayarlar, Oyun, Emeği geçenler**)

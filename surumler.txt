@@ -1,3 +1,10 @@
+# 1.16.0
+İndirme adresi değişti: jourcrew.com/after-curfew
+Bilgisayar: oyunu bir kez aç ve birkaç dakika açık tut. Launcher kendini yeniler.
+Telefon: yeni uygulamayı bu adresten indir, eskisinin üstüne kur. Kayıtların durur.
+Ayarlar, Oyun kısmında yeni sayfa: Emeği geçenler.
+Birlikte oynayan herkes güncellemeli.
+
 # 1.15.0
 Yetenek, başarım ve karaborsa açıklamaları altı dilde daha anlaşılır yazıldı.
 Seçim, ayarlar, duraklatma, başarım ve sicil ekranları yenilendi. Telefonda yazılar daha büyük.

@@ -1,6 +1,6 @@
-# 1.15.0
-Skill, achievement and black market descriptions are clearer in all six languages.
-Select, settings, pause, achievement and service record screens redone. Larger words on phones.
-The Butcher's cleaver goes to whoever he hooked. The Angler's lure catches anyone who steps on it.
-Dozens of bugs fixed in online play, saves, maps and between waves.
+# 1.16.0
+The download address has moved: jourcrew.com/after-curfew
+Computer: open the game once and leave it open for a few minutes. The launcher renews itself.
+Phone: get the new app from that address and install it over the old one. Your progress stays.
+New page under Settings, Game: Credits.
 Everyone who plays together needs this update.

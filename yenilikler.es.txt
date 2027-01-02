@@ -1,6 +1,6 @@
-# 1.15.0
-Las habilidades, los logros y el mercado negro se explican con más claridad en los seis idiomas.
-Selección, ajustes, pausa, logros y hoja de servicio renovados. Letras más grandes en el móvil.
-El cuchillo del Carnicero va a quien enganchó. El cebo del Pescador atrapa a quien lo pise.
-Decenas de errores corregidos en el juego en línea, las partidas guardadas, los mapas y entre oleadas.
+# 1.16.0
+La dirección de descarga ha cambiado: jourcrew.com/after-curfew
+Ordenador: abre el juego una vez y déjalo abierto unos minutos. El launcher se renueva solo.
+Móvil: descarga la nueva aplicación de esa dirección e instálala sobre la anterior. Tu progreso se conserva.
+Nueva página en Ajustes, Juego: Créditos.
 Todos los que juegan juntos deben actualizar.
