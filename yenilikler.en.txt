@@ -1,6 +1,6 @@
-# 1.14.0
-Every sign on the maps has been made anew: neon, light boxes, wood, cloth banners.
-New sounds for the machete and the axe: now you hear them strike flesh.
-In the lobby speech bubbles no longer cover faces. Alone, the chat tells you so.
-Shop, pause and result screens are easier to read. Buttons are easier to hit on phones.
+# 1.15.0
+Skill, achievement and black market descriptions are clearer in all six languages.
+Select, settings, pause, achievement and service record screens redone. Larger words on phones.
+The Butcher's cleaver goes to whoever he hooked. The Angler's lure catches anyone who steps on it.
+Dozens of bugs fixed in online play, saves, maps and between waves.
 Everyone who plays together needs this update.

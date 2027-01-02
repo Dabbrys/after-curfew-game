@@ -1,6 +1,6 @@
-# 1.14.0
-Todos los carteles de los mapas son nuevos: neón, cajas de luz, madera y lonas.
-Nuevos sonidos para el machete y el hacha: ahora se oye que golpean carne.
-En la sala los globos ya no tapan las caras. Si no hay nadie más, el chat lo dice.
-Tienda, pausa y resultados se leen mejor. En el móvil es más fácil pulsar los botones.
-Todos los que juegan juntos necesitan esta actualización.
+# 1.15.0
+Las habilidades, los logros y el mercado negro se explican con más claridad en los seis idiomas.
+Selección, ajustes, pausa, logros y hoja de servicio renovados. Letras más grandes en el móvil.
+El cuchillo del Carnicero va a quien enganchó. El cebo del Pescador atrapa a quien lo pise.
+Decenas de errores corregidos en el juego en línea, las partidas guardadas, los mapas y entre oleadas.
+Todos los que juegan juntos deben actualizar.

@@ -1,6 +1,6 @@
-# 1.14.0
-Haritalardaki bütün tabelalar baştan yapıldı: neon, ışıklı kutu, ahşap, bez afiş.
-Pala ve baltanın sesleri yenilendi: artık ete vurduğunu duyuyorsun.
-Lobide konuşma balonları yüzleri kapatmıyor. Tek başınaysan sohbet bunu söylüyor.
-Dükkân, duraklatma ve sonuç ekranları daha okunur. Telefonda düğmelere basmak kolaylaştı.
+# 1.15.0
+Yetenek, başarım ve karaborsa açıklamaları altı dilde daha anlaşılır yazıldı.
+Seçim, ayarlar, duraklatma, başarım ve sicil ekranları yenilendi. Telefonda yazılar daha büyük.
+Kasap'ın satırı kancaya takılana iner, Zokacı'nın yemi üstüne basan herkesi yakalar.
+Birlikte oyunda, kayıtlarda, haritalarda ve dalga geçişlerinde onlarca hata giderildi.
 Birlikte oynayan herkes güncellemeli.
