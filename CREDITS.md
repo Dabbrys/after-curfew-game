@@ -19,15 +19,17 @@
 | Silah sesleri | [Freesound](https://freesound.org), mini-cry deposundan | ninebilly, michorvath, lensflare8642, hyperix6, SuperPhat, jackthemurray | CC0 |
 | Zombi ve insan sesleri | [OpenGameArt](https://opengameart.org) | Darsycho, Vinrax, thebardofblasphemy | CC0 |
 | Darbe, kemik, balçık, çığlık, metal sesleri | OpenGameArt ([Fleshy Bone Break](https://opengameart.org/content/fleshy-bone-breaksnap-sfx), [Evil Screech](https://opengameart.org/content/evil-screech-1), [Female Scream](https://opengameart.org/content/female-scream-1), [Impact](https://opengameart.org/content/10-impactshield-blocks), [Slime](https://opengameart.org/content/10-slimewater-monsterwater), [Metal and Wood](https://opengameart.org/content/100-cc0-metal-and-wood-sfx)); karışımlar bizim | Zane Little Music, Nocturnal_Vanguard, StarNinjas, rubberduck | CC0 |
+| Baltanın isabeti | OpenGameArt ([Impact](https://opengameart.org/content/impact), [Ripping Into Meat](https://opengameart.org/content/ripping-into-meat), [Fleshy Bone Break](https://opengameart.org/content/fleshy-bone-breaksnap-sfx)); karışım bizim | qubodup, Eldritch Grim, Zane Little Music | CC0 |
 | Patron sesleri | elevenlabs.io: [ElevenLabs](https://elevenlabs.io) ile üretildi, canavar sesi işlemesi bizim | ElevenLabs | Ücretsiz plan: ticari olmayan kullanım, kaynak gösterilir. Oyun para kazanacaksa sesler ücretli planla yeniden üretilir (`tools/boss_takes.json`) |
 | Kırılma ve atölye sesleri, üçüncü köpek havlaması, patlama 2, düşen gövde, kalp atışı | OpenGameArt: Sci-Fi Sounds ([Kenney](https://kenney.nl)), 75 CC0 breaking / falling / hit sfx, 68 Workshop Sounds, köpek sesleri; karışımlar ve kalp atışı bizim | Kenney, rubberduck, OpenGameArt katkıcıları | CC0 |
-| Gök gürültüsü, yağmur, tren, korna, alev, yangın, patlama 1 ve 3, köpek havlaması 1 ve 2, hırlama, düğme, hurda, pala, sac, düşen mermi | Yapay zekâyla üretildi (OpenAI Sound); kesim ve seviye bizim | | Kendi üretimimiz |
+| Gök gürültüsü, yağmur, tren, korna, alev, yangın, patlama 1 ve 3, köpek havlaması 1 ve 2, hırlama, düğme, hurda, pala (savurma ve isabet), sac, düşen mermi | Yapay zekâyla üretildi (OpenAI Sound); kesim ve seviye bizim | | Kendi üretimimiz |
 | Korkuluktan tırmanma | OpenGameArt: 50 RPG Sound Effects, [Metal and Wood](https://opengameart.org/content/100-cc0-metal-and-wood-sfx); karışım bizim (`tools/make_climbs.py`) | Kenney, rubberduck | CC0 |
 | Mezardan çıkma | OpenGameArt: 25 CC0 Mud SFX, 100 CC0 SFX 2, Fantasy Weapons and Apparel SFX Library; karışım bizim (`tools/make_climbs.py`) | rubberduck, Jan Schupke | CC0 |
 | Müzik: Post Apocalyptic Wastelands | OpenGameArt | Juhani Junkala (SubspaceAudio) | CC0 |
 | Arayüz sesleri | OpenGameArt | Kenney | CC0 |
 | Hafif makineli, kart ve eşya resimlerinin çoğu, tabelalar, etiketler, şarjör, taret, tuzaklar, yıldızlar, efektler | `tools/` altındaki betikler | After Curfew | bizim |
 | Motor | [Godot 4.7.2](https://godotengine.org/license) | Godot katkıcıları | MIT |
+| Tabela yazıları (Yeseva One, Lilita One, Tilt Neon, Racing Sans One, Overpass, Barlow Condensed, Bangers, Lobster, Nosifer, Sancreek, Alfa Slab One, Caveat Brush, Bungee, Playball) | [Google Fonts](https://fonts.google.com); tabelalar kendi tasarımımız (`tools/make_boards.py`) | Yazı tiplerinin yazarları | OFL 1.1 |
 
 ## Godot Engine: MIT License
 

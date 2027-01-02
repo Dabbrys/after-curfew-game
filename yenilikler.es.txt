@@ -1,6 +1,6 @@
-# 1.13.0
-25 sonidos cambiados: truenos, explosiones, el tren, el lanzallamas, los perros y más.
-Nueva pestaña en Ajustes: Accesibilidad. Texto y subtítulos grandes, imagen más tranquila.
-En pausa puedes ver tus habilidades también con el teclado y el mando.
-Con mala conexión, los golpes de los zombis llegan con mucho menos retraso.
-Con el disco lleno se podía dañar la partida. Corregido. Todos los que juegan juntos deben actualizar.
+# 1.14.0
+Todos los carteles de los mapas son nuevos: neón, cajas de luz, madera y lonas.
+Nuevos sonidos para el machete y el hacha: ahora se oye que golpean carne.
+En la sala los globos ya no tapan las caras. Si no hay nadie más, el chat lo dice.
+Tienda, pausa y resultados se leen mejor. En el móvil es más fácil pulsar los botones.
+Todos los que juegan juntos necesitan esta actualización.

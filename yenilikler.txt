@@ -1,6 +1,6 @@
-# 1.13.0
-25 ses değişti: gök gürültüsü, patlamalar, tren, alev silahı, köpekler ve fazlası.
-Ayarlarda yeni sekme: Erişilebilirlik. Büyük yazı, büyük altyazı, sakin görüntü.
-Duraklatınca yeteneklerine klavye ve oyun koluyla da bakarsın.
-Zayıf internette birlikte oynarken zombilerin vuruşu çok daha az gecikiyor.
-Disk doluyken kayıt bozulabiliyordu, giderildi. Birlikte oynayan herkes güncellemeli.
+# 1.14.0
+Haritalardaki bütün tabelalar baştan yapıldı: neon, ışıklı kutu, ahşap, bez afiş.
+Pala ve baltanın sesleri yenilendi: artık ete vurduğunu duyuyorsun.
+Lobide konuşma balonları yüzleri kapatmıyor. Tek başınaysan sohbet bunu söylüyor.
+Dükkân, duraklatma ve sonuç ekranları daha okunur. Telefonda düğmelere basmak kolaylaştı.
+Birlikte oynayan herkes güncellemeli.
